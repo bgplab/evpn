@@ -17,6 +17,13 @@ extra:
     'Upcoming Labs': '3-upcoming'
     'About': '99-about'
   min_extra_toc: 2
+  llmstxt:
+    intro: |
+      Hands-on VXLAN and EVPN configuration lab exercises built with netlab (https://netlab.tools/).
+      Every page is available as Markdown (the URLs listed below). The lab topologies,
+      solution topologies, validation tests, and device configuration templates are in the
+      GitHub repository (https://github.com/bgplab/evpn); the lab described in
+      <category>/<lab>.md is in the <category>/<lab> directory of the repository.
   other:
     'BGP': 'https://bgplabs.net/'
     'IS-IS': 'https://isis.bgplabs.net/'
@@ -25,6 +32,8 @@ copyright: (C) 2025–2026 Ivan Pepelnjak (ipSpace.net AG)
 plugins:
 - search
 - include_dir_to_nav
+hooks:
+- _mkdocs_theme/hooks/llmstxt.py
 nav:
 - Overview:
   - index.md
