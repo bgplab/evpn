@@ -1,5 +1,7 @@
 #
-# Python library requirements for BGP labs content development
+# Python library requirements for VXLAN/EVPN labs content development
 #
-mkdocs-material
+mkdocs
 mkdocs-include-dir-to-nav
+pre-commit
+yamllint

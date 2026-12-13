@@ -47,5 +47,5 @@ links: [ s1-s2 ]
 
 message: |
   The "Symmetric IRB with IP-VRF EVPN instances" lab is ready.
-  
+
   Use "netlab connect" to connect to lab devices.
