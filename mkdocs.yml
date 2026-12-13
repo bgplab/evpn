@@ -24,6 +24,7 @@ extra:
       solution topologies, validation tests, and device configuration templates are in the
       GitHub repository (https://github.com/bgplab/evpn); the lab described in
       <category>/<lab>.md is in the <category>/<lab> directory of the repository.
+    optional: [ Upcoming ]
   other:
     'BGP': 'https://bgplabs.net/'
     'IS-IS': 'https://isis.bgplabs.net/'
@@ -62,6 +63,8 @@ nav:
 - "Designs":
   - design/1-rr.md
   - "EBGP-Only EVPN": design/2-ebgp.md
+- "Upcoming":
+  - Overview: 3-upcoming.md
 
 markdown_extensions:
 - footnotes

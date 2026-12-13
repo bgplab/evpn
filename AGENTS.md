@@ -19,7 +19,8 @@ There is no application code to build; the "code" is YAML topologies, Jinja2 tem
 | Path | Contents |
 |------|----------|
 | `vxlan/`, `evpn/`, `services/`, `design/` | Lab directories, grouped by category: VXLAN with static ingress replication, EVPN control plane, complex EVPN services, and EVPN designs. One directory per lab (e.g., `evpn/1-bridging/`). |
-| `docs/` | MkDocs source. `docs/<category>/<lab>.md` is the lab description; `docs/<category>/*.png` are topology diagrams, packet-flow diagrams and validation screenshots. There are no per-category overview pages; `docs/index.md` (the site home page) lists all labs grouped by category (`#vxlan`, `#evpn`, `#services`, `#design` anchors) and includes the planned labs as unlinked list items. |
+| `docs/` | MkDocs source. `docs/<category>/<lab>.md` is the lab description; `docs/<category>/*.png` are topology diagrams, packet-flow diagrams and validation screenshots. There are no per-category overview pages; `docs/index.md` (the site home page) lists all labs grouped by category (`#vxlan`, `#evpn`, `#services`, `#design` anchors) and includes the planned labs as unlinked list items (they're also described in `docs/3-upcoming.md`). |
+| `docs/3-upcoming.md` | Planned labs (the "Upcoming" nav section, listed as optional in `llms.txt`). |
 | `docs/1-setup.md`, `docs/4-codespaces.md`, `docs/img/` | Installation and GitHub Codespaces instructions (and their screenshots). |
 | `docs/99-about.md` | Project history. |
 | `defaults.yml` | Project-wide netlab defaults pulled in by every topology (`defaults.sources.extra`): default device (`eos`), provider (`clab`), external-device group (`frr`), hosts (`linux`), plugin search path. |
@@ -55,21 +56,19 @@ netlab up solution.yml    # start the completed lab ("Cheating")
 ```bash
 git submodule update --init          # fetch _mkdocs_theme
 python3 -m venv .venv && . .venv/bin/activate
-pip install mkdocs mkdocs-include-dir-to-nav
+pip install -r requirements-dev.txt
 mkdocs serve                         # live preview at http://127.0.0.1:8000
 mkdocs build --strict                # writes the site to _html/
 ```
 
-The `_mkdocs_theme/hooks/llmstxt.py` hook (enabled in `mkdocs.yml`) publishes the Markdown source of every page next to its HTML page, adds a `<link rel="alternate" type="text/markdown">` to every page, and generates `/llms.txt` from the navigation. Its settings are in `extra.llmstxt` in `mkdocs.yml`. A page's description in `llms.txt` is its first top-level paragraph, so start every page with a paragraph that summarizes it.
+The `_mkdocs_theme/hooks/llmstxt.py` hook (enabled in `mkdocs.yml`) publishes the Markdown source of every page next to its HTML page, adds a `<link rel="alternate" type="text/markdown">` to every page, and generates `/llms.txt` from the navigation. Its settings are in `extra.llmstxt` in `mkdocs.yml`; the "Upcoming" nav section is listed as optional. A page's description in `llms.txt` is its first top-level paragraph, so start every page with a paragraph that summarizes it.
 
 ### Checks
 
-The repository has no pre-commit or `yamllint` configuration yet. Use the same rules as the sibling BGP and IS-IS repositories (120-char lines, non-indented sequences, `truthy` disabled) and don't introduce new trailing spaces:
+`.pre-commit-config.yaml` runs `yamllint` (config in `.yamllint`: 120-char lines, non-indented sequences, `truthy` disabled). Install the development tools with `pip install -r requirements-dev.txt` and run the checks manually before proposing changes:
 
 ```bash
-yamllint -d '{extends: default, rules: {braces: {max-spaces-inside: 1}, brackets: {max-spaces-inside: 1},
-  colons: {max-spaces-after: -1}, indentation: {indent-sequences: false}, truthy: disable,
-  document-start: disable, comments: disable, line-length: {max: 120}}}' $(git ls-files '*.yml')
+yamllint $(git ls-files '*.yml')
 ```
 
 If you have netlab installed, also run `netlab create` (or `netlab up`) for both `topology.yml` and `solution.yml` in the lab directory you changed to make sure the topologies still transform without errors. Run `mkdocs build --strict` after changing documentation or `mkdocs.yml` and check for warnings (broken links, pages missing from the navigation).
@@ -108,7 +107,8 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`vxla
 8. **Register the lab** — a lab doesn't appear on the site until it is linked:
    - `mkdocs.yml` `nav:` (in the right section),
    - the lab list in `docs/index.md` (replace the unlinked "planned lab" item if there is one; new labs are marked with `<!--new-->` until they are announced on the ipSpace.net blog),
-   - the top-level `README.md` lab list (links use the lab directory, e.g. `evpn/1-bridging`).
+   - the top-level `README.md` lab list (links use the lab directory, e.g. `evpn/1-bridging`),
+   - remove it from `docs/3-upcoming.md` if it was listed there.
 
 ## Writing style
 

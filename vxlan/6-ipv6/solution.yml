@@ -20,7 +20,7 @@ groups:
     device: linux
 
 module: [ vlan, ospf, vxlan ]
-defaults.vxlan.use_v6_vtep: True 
+defaults.vxlan.use_v6_vtep: True
 
 prefix:
   red.ipv4: 172.16.0.0/24

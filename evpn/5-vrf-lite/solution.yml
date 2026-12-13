@@ -53,5 +53,5 @@ message: |
   The solution for the "Implement VRF-Lite with EVPN/VXLAN" lab is ready. Do not
   cheat (you learn more if you figure things out on your own). Use this topology
   only when everything else fails.
-  
+
   Use "netlab connect" to connect to lab devices.

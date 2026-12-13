@@ -16,7 +16,7 @@ This series of VXLAN/EVPN hands-on labs will help you master numerous aspects of
 
 [^PC]: Some assembly required: while some virtual machines or containers are easy to download, you'll have to build a Vagrant box or install a vendor-supplied Vagrant box or Docker container image for most other platforms. See [installation and setup](1-setup.md) for details.
 
-Over a dozen labs are already waiting for you (with more coming soon), but if this is your first visit to this site, you should start with the [Installation and Setup](1-setup.md) documentation or [run VXLAN/EVPN labs in GitHub codespaces](4-codespaces.md).
+Over a dozen labs are already waiting for you (with [more coming soon](3-upcoming.md)), but if this is your first visit to this site, you should start with the [Installation and Setup](1-setup.md) documentation or [run VXLAN/EVPN labs in GitHub codespaces](4-codespaces.md).
 
 ## Configure VXLAN {#vxlan}
 

@@ -46,5 +46,5 @@ links: [ s1-s2 ]
 
 message: |
   The "EVPN Asymmetric Integrated Routing and Bridging (IRB)" lab is ready.
-  
+
   Use "netlab connect" to connect to lab devices.
