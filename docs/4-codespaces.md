@@ -28,6 +28,7 @@ device set to srlinux in /home/user/evpn/defaults.yml
 
 * You will have to [download the Arista cEOS container](https://www.arista.com/en/support/software-download) (registration required) and [copy it into your GitHub codespace](https://blog.ipspace.net/2024/07/arista-eos-codespaces/).
 * Nokia SR Linux container is published in a public repository and can be downloaded automatically.
+* By default, this repository starts a 4-core 16GB codespace VM. You might have to select a larger VM to handle large labs.
 
 ## Start a Lab
 
