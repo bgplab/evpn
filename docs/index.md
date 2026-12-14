@@ -18,6 +18,8 @@ This series of VXLAN/EVPN hands-on labs will help you master numerous aspects of
 
 Over a dozen labs are already waiting for you (with [more coming soon](3-upcoming.md)), but if this is your first visit to this site, you should start with the [Installation and Setup](1-setup.md) documentation or [run VXLAN/EVPN labs in GitHub codespaces](4-codespaces.md).
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/bgplab/evpn)
+
 ## Configure VXLAN {#vxlan}
 
 In these labs, you'll learn how to configure VXLAN with static ingress replication and use it to build VLANs, layer-3 segments, or VRF-Lite deployments:
