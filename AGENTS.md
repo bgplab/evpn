@@ -25,7 +25,7 @@ There is no application code to build; the "code" is YAML topologies, Jinja2 tem
 | `docs/99-about.md` | Project history. |
 | `defaults.yml` | Project-wide netlab defaults pulled in by every topology (`defaults.sources.extra`): default device (`eos`), provider (`clab`), external-device group (`frr`), hosts (`linux`), plugin search path. |
 | `plugin/` | Project netlab plugins: `check_evpn` (removes the `vxlan`/`evpn` modules from devices on which netlab can't configure EVPN and tells the user to configure them manually), `check_validate` (removes validation tests when the netlab release is older than `_validate_version`), `no_bgp_vrf` (removes BGP from VRF definitions, so the student has to configure it). |
-| `_template/` | Starting point for a new lab: `boilerplate.md` (docs page skeleton based on `vxlan/1-single`), `README.md` (lab directory README), `topology.yml`, `validate.yml` and `index-idea.md` (placeholder page for an unfinished lab). **Warning:** `topology.yml`, `validate.yml` and `index-idea.md` are still the BGP-labs versions (BGP route server, `version: 1.8.3`, `name:` attribute); use an existing lab as the starting point for those. |
+| `_template/` | Starting point for a new lab: `topology.yml`, `solution.yml`, `validate.yml` (a two-switch EVPN MAC-VRF lab based on `evpn/1-bridging`, with commented-out optional elements), `README.md` (lab directory README), and `index.md` (docs page skeleton with the sample text and reference tables for the template topology, commented-out optional sections, and the "still under development" tip for unfinished labs). Placeholders: `TITLE` (lab title), `CATEGORY` (`evpn`), `LAB` (`1-bridging`), `SLUG` (`bridging`, used in image names), `TEMPLATE` (custom configuration template name). |
 | `mkdocs.yml` | Site configuration and **explicit navigation**; also enables the `llms.txt` hook (see below). |
 | `_mkdocs_theme/` | Git submodule (`bgplab/mkdocs-theme`) with the custom MkDocs theme, shared with the other bgplabs.net sites. |
 | `_html/` | Generated site output (git-ignored). Never edit it. |
@@ -77,7 +77,12 @@ If you have netlab installed, also run `netlab create` (or `netlab up`) for both
 
 Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`vxlan/3-irb`, `evpn/7-symm-irb`, `design/2-ebgp`). Pick the next free number in the category.
 
-1. **Lab directory** — start from the most similar existing lab (for example, `evpn/1-bridging` for a simple two-switch lab, `evpn/7-symm-irb` for a lab with validation tests, `design/1-rr` for a leaf-and-spine fabric), and copy `_template/README.md`.
+1. **Lab directory** — copy the template:
+   ```bash
+   mkdir evpn/10-newlab
+   cp _template/topology.yml _template/solution.yml _template/validate.yml _template/README.md evpn/10-newlab/
+   ```
+   The template files describe a simple two-switch lab; replace the placeholders, uncomment the optional elements you need, and remove the rest. When the lab is closer to another existing lab (for example, `evpn/7-symm-irb` for IP-VRFs, `design/1-rr` for a leaf-and-spine fabric), start from that lab instead.
 2. **`topology.yml`**:
    - First line: a comment with the lab title (must match the docs title).
    - `defaults.sources.extra: [ ../../defaults.yml ]`.
@@ -93,7 +98,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`vxla
 3. **`solution.yml`** — the same topology with the modules and settings the student is supposed to configure. Keep the first-line comment, the nodes, and the links identical to `topology.yml` so the "Reference Information" tables apply to both. Labs whose solution can't be expressed with netlab modules ship configuration templates instead (see `evpn/8-proxy-arp`).
 4. **`validate.yml`** — tests usually run on the Linux hosts (`ping('hb2')`) or the switches (`ospf_neighbor`, `bgp_neighbor`, …) using netlab validation plugins. Restrict device-specific tests to devices that support them (`devices: [ frr, eos ]`). Reference addresses through the topology, not as literal prefixes.
 5. **`README.md`** — `# <Title>` plus a sentence linking to `../../docs/<category>/<lab>.md` and the topology image (see `evpn/1-bridging/README.md`).
-6. **Docs page `docs/<category>/<lab>.md`** — copy `_template/boilerplate.md`, replace the placeholders (marked with `==…==`), and remove the sections you don't need. The page structure (references: `docs/evpn/1-bridging.md`, `docs/evpn/7-symm-irb.md`):
+6. **Docs page `docs/<category>/<lab>.md`** — copy `_template/index.md`, replace the placeholders, and remove the HTML comments and the optional sections you don't need. The page structure (references: `docs/evpn/1-bridging.md`, `docs/evpn/7-symm-irb.md`):
    - `# Title`, introduction, `![Lab topology](topology-<slug>.png)`
    - `### Device Requirements {#req}` (link to the netlab module platform-support tables)
    - `## Start the Lab` (change directory; `netlab up`; `netlab connect`)
@@ -109,6 +114,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`vxla
    - the lab list in `docs/index.md` (replace the unlinked "planned lab" item if there is one; new labs are marked with `<!--new-->` until they are announced on the ipSpace.net blog),
    - the top-level `README.md` lab list (links use the lab directory, e.g. `evpn/1-bridging`),
    - remove it from `docs/3-upcoming.md` if it was listed there.
+   Unfinished labs go into the "Upcoming" nav section with the "still under development" tip from `_template/index.md`.
 
 ## Writing style
 

@@ -1,7 +1,6 @@
-# NAME
+# TITLE
 
 This directory contains the *netlab* topology file for the
+**[TITLE](../../docs/CATEGORY/LAB.md)** lab.
 
-**[NAME](../../docs/PFX/NAME.md)** lab.
-
-![](../../docs/PFX/topology-NAME.png)
+![](../../docs/CATEGORY/topology-SLUG.png)
