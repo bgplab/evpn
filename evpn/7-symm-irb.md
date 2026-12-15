@@ -1,3 +1,6 @@
+---
+description: "Combine a MAC-VRF instance for a stretched VLAN with an IP-VRF instance and a transit VNI to route between VLANs (symmetric IRB)."
+---
 # Symmetric IRB with IP-VRF EVPN Instances
 
 In the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise, you learned how to configure a MAC-VRF instance to enable bridging across a VXLAN segment with the EVPN control plane. In the [VPN IP Routing in EVPN Fabrics](6-ip-routing.md) one, you used an IP-VRF instance to implement IP routing for a tenant network. Can we combine the two approaches? Definitely, you'll master that in this lab exercise.

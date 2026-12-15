@@ -11,39 +11,39 @@ GitHub repository (https://github.com/bgplab/evpn); the lab described in
 ## Overview
 
 - [Labs Overview](https://evpn.bgplabs.net/index.md): Hands-on VXLAN and EVPN lab exercises built with netlab: VXLAN, EVPN bridging and routing, complex EVPN services, and EVPN designs on many platforms.
-- [Installation and Setup](https://evpn.bgplabs.net/1-setup.md): It's easiest to use the VXLAN/EVPN labs with netlab.
+- [Installation and Setup](https://evpn.bgplabs.net/1-setup.md): Install netlab and set up the VXLAN/EVPN labs: choose the lab switches, the external devices, and the virtualization environment (containers or VMs).
 - [Use GitHub Codespaces](https://evpn.bgplabs.net/4-codespaces.md): Run the VXLAN/EVPN labs in a free GitHub codespace with container-based lab devices (Arista cEOS or Nokia SR Linux).
-- [About the Project](https://evpn.bgplabs.net/99-about.md): In 2023, I started the Open-Source BGP Labs project to recreate the labs I created in the early 1990s. As I posted a status update a year later, Henk Smit suggested I do the same for IS-IS.
+- [About the Project](https://evpn.bgplabs.net/99-about.md): How the Open-Source VXLAN/EVPN Configuration Labs project started (after the BGP and IS-IS labs), the tools it uses, and how you can contribute.
 
 ## VXLAN
 
-- [Extend a Single VLAN Segment with VXLAN](https://evpn.bgplabs.net/vxlan/1-single.md): VXLAN is a data-plane-only technology that encapsulates Ethernet frames in UDP packets (using the VXLAN header defined in the RFC 7348 as the shim between the two).
+- [Extend a Single VLAN Segment with VXLAN](https://evpn.bgplabs.net/vxlan/1-single.md): Use VXLAN with static ingress replication to extend a single VLAN between two switches across an IP-only underlay network.
 - [More Complex VXLAN Deployment Scenario](https://evpn.bgplabs.net/vxlan/2-complex.md): Extend several VLANs with VXLAN, where some VLANs aren't present on all switches and one bridge domain uses different VLAN tags on different switches.
-- [Routing Between VXLAN Segments](https://evpn.bgplabs.net/vxlan/3-irb.md): In the previous lab exercises, we extended isolated VLANs with VXLAN segments. Now, we'll add routing to the mix: the switches using VXLAN to extend VLANs will also route between them.
-- [Anycast Gateways on VXLAN Segments](https://evpn.bgplabs.net/vxlan/4-anycast.md): In the previous lab exercise, we configured routing between VXLAN segments using a dirty hack: the hosts used the IP address of the adjacent switch as the default gateway.
+- [Routing Between VXLAN Segments](https://evpn.bgplabs.net/vxlan/3-irb.md): Route between VLANs extended with VXLAN segments: the switches that bridge the VLANs across the IP underlay also route between them.
+- [Anycast Gateways on VXLAN Segments](https://evpn.bgplabs.net/vxlan/4-anycast.md): Configure an anycast gateway shared by all switches on VXLAN segments, so all hosts in a subnet use the same default gateway.
 - [Implement VRF-Lite with VXLAN](https://evpn.bgplabs.net/vxlan/5-vrf-lite.md): Use VXLAN segments instead of routed point-to-point VLANs to build a VRF-Lite design with two VRFs, three switches, and a core router. An expert-level lab.
-- [Running VXLAN over an IPv6-Only Underlay Network](https://evpn.bgplabs.net/vxlan/6-ipv6.md): While RFC 7348 specifies VXLAN transport over IPv4 and IPv6, very few vendors implemented VXLAN over IPv6.
+- [Running VXLAN over an IPv6-Only Underlay Network](https://evpn.bgplabs.net/vxlan/6-ipv6.md): Find out whether your device supports VXLAN over IPv6: extend a VLAN across three switches connected by an IPv6-only underlay network.
 
 ## EVPN
 
-- [Build an EVPN-Based MAC-VRF Instance](https://evpn.bgplabs.net/evpn/1-bridging.md): By completing the VXLAN lab exercises, you learned how to configure the transport of Ethernet frames across an IP network.
+- [Build an EVPN-Based MAC-VRF Instance](https://evpn.bgplabs.net/evpn/1-bridging.md): Add the EVPN control plane to a VXLAN network: build a MAC-VRF instance that extends a VLAN without static VTEP lists or data-plane learning.
 - [More Complex EVPN/VXLAN Bridging Scenario](https://evpn.bgplabs.net/evpn/2-complex.md): Use EVPN to extend several VLANs, where some VLANs aren't present on all switches and one bridge domain uses different VLAN tags on different switches.
-- [IRB with EVPN MAC-VRF Instances](https://evpn.bgplabs.net/evpn/3-irb.md): In the previous lab exercises, we created MAC-VRFs to extend isolated VLANs with VXLAN segments using the EVPN control plane. Now, we'll add routing to the mix: the switches using EVPN/VXLAN to extend VLANs will also route between them.
-- [EVPN Asymmetric IRB](https://evpn.bgplabs.net/evpn/4-asym-irb.md): In the previous lab exercise, we created an EVPN-based VRF that connected two stretched VLANs. We had an easy task because hosts from every VLAN were connected to every switch.
-- [Implement VRF-Lite with EVPN/VXLAN](https://evpn.bgplabs.net/evpn/5-vrf-lite.md): In the Implement VRF-Lite with VXLAN lab exercise, you learned how you can use VXLAN segments (acting as transit VLANs) to build a VRF-Lite service.
-- [VPN IP Routing in EVPN Fabrics](https://evpn.bgplabs.net/evpn/6-ip-routing.md): In the Implement VRF-Lite with EVPN/VXLAN lab exercise, you implemented an extremely awkward way of building a layer-3 VPN with EVPN.
-- [Symmetric IRB with IP-VRF EVPN Instances](https://evpn.bgplabs.net/evpn/7-symm-irb.md): In the Build an EVPN-Based MAC-VRF Instance lab exercise, you learned how to configure a MAC-VRF instance to enable bridging across a VXLAN segment with the EVPN control plane.
+- [IRB with EVPN MAC-VRF Instances](https://evpn.bgplabs.net/evpn/3-irb.md): Route between VLANs extended with EVPN MAC-VRF instances, using anycast gateways on two switches that both bridge and route.
+- [EVPN Asymmetric IRB](https://evpn.bgplabs.net/evpn/4-asym-irb.md): Use asymmetric IRB to route between VLANs that aren't present on every switch, and see why it's a bad fit for sparsely connected hosts.
+- [Implement VRF-Lite with EVPN/VXLAN](https://evpn.bgplabs.net/evpn/5-vrf-lite.md): Build a VRF-Lite service over transit VXLAN segments with the EVPN control plane, running a routing protocol in each VRF between the edge switches.
+- [VPN IP Routing in EVPN Fabrics](https://evpn.bgplabs.net/evpn/6-ip-routing.md): Implement a layer-3 VPN with EVPN IP-VRF instances, type-5 EVPN routes (RFC 9136) transit VNIs.
+- [Symmetric IRB with IP-VRF EVPN Instances](https://evpn.bgplabs.net/evpn/7-symm-irb.md): Combine a MAC-VRF instance for a stretched VLAN with an IP-VRF instance and a transit VNI to route between VLANs (symmetric IRB).
 - [Proxy ARP in EVPN MAC-VRF Instances](https://evpn.bgplabs.net/evpn/8-proxy-arp.md): Use the MAC and IP addresses in EVPN MAC/IP routes to implement proxy ARP (ARP suppression) and reduce ARP flooding in EVPN MAC-VRF instances.
-- [Intra-Subnet Routing with ARP Routes](https://evpn.bgplabs.net/evpn/9-arp-routes.md): In the previous EVPN lab exercises, you explored various mechanisms EVPN provides to implement layer-2 forwarding with MAC VRFs and layer-3 forwarding with IP VRFs.
+- [Intra-Subnet Routing with ARP Routes](https://evpn.bgplabs.net/evpn/9-arp-routes.md): Fix suboptimal ingress routing into a stretched VLAN by advertising ARP/ND entries as host routes in type-5 EVPN routes. An expert-level lab.
 
 ## Services
 
-- [Private VLANs](https://evpn.bgplabs.net/services/1-pvlan.md): A Private VLAN (PVLAN) is (according to Wikipedia) a VLAN in which devices connected to a private port can communicate with devices connected to uplink ports but not with those connected to other private ports.
+- [Private VLANs](https://evpn.bgplabs.net/services/1-pvlan.md): Implement a private VLAN with EVPN MAC-VRF instances and asymmetric route targets, so hosts can reach a server but not each other.
 
 ## Designs
 
-- [BGP Route Reflectors in EVPN Fabrics](https://evpn.bgplabs.net/design/1-rr.md): BGP was designed to be used with a full mesh of IBGP sessions within an autonomous system.
-- [EBGP-Only EVPN](https://evpn.bgplabs.net/design/2-ebgp.md): EVPN was designed for use on IBGP sessions within an autonomous system, with IGP (OSPF or IS-IS) providing paths to BGP next hops.
+- [BGP Route Reflectors in EVPN Fabrics](https://evpn.bgplabs.net/design/1-rr.md): Use BGP route reflectors on the spine switch to distribute EVPN routes in a leaf-and-spine fabric instead of a full mesh of IBGP sessions.
+- [EBGP-Only EVPN](https://evpn.bgplabs.net/design/2-ebgp.md): Deploy EVPN in an EBGP-only leaf-and-spine fabric in which every switch is in a different autonomous system and EBGP replaces the IGP.
 
 ## Optional
 

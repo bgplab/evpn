@@ -1,3 +1,6 @@
+---
+description: "Configure an anycast gateway shared by all switches on VXLAN segments, so all hosts in a subnet use the same default gateway."
+---
 # Anycast Gateways on VXLAN Segments
 
 In the [previous lab exercise](3-irb.md), we configured routing between VXLAN segments using a dirty hack: the hosts used the IP address of the adjacent switch as the default gateway. In this exercise, we'll fix our implementation and use the same default gateway (shared among all switches) on all hosts in a subnet.

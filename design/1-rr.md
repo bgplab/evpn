@@ -1,3 +1,6 @@
+---
+description: "Use BGP route reflectors on the spine switch to distribute EVPN routes in a leaf-and-spine fabric instead of a full mesh of IBGP sessions."
+---
 # BGP Route Reflectors in EVPN Fabrics
 
 BGP was designed to be used with a full mesh of IBGP sessions within an autonomous system. That's clearly an impossible requirement as soon as your network is larger than a few nodes, and we've been using [BGP route reflectors](https://bgplabs.net/ibgp/3-rr/) as a scalability mechanism for decades.

@@ -1,3 +1,6 @@
+---
+description: "Fix suboptimal ingress routing into a stretched VLAN by advertising ARP/ND entries as host routes in type-5 EVPN routes. An expert-level lab."
+---
 # Intra-Subnet Routing with ARP Routes
 
 In the previous EVPN lab exercises, you explored various mechanisms EVPN provides to implement layer-2 forwarding with MAC VRFs and layer-3 forwarding with IP VRFs. Now, imagine you want to implement a stretched VLAN (MAC VRF) and want it to be reachable from other subnets in the same IP VRF:
