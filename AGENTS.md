@@ -86,7 +86,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`vxla
 2. **`topology.yml`**:
    - First line: a comment with the lab title (must match the docs title).
    - `defaults.sources.extra: [ ../../defaults.yml ]`.
-   - `version: 25.10` (or the newer netlab release the lab needs).
+   - `version: '25.10'` (or the newer netlab release the lab needs). Quote `version` and `_validate_version` values: unquoted, YAML reads `25.10` as the float `25.1`.
    - `module:` — the modules netlab preconfigures (usually `vlan`, `ospf`, `bgp`). Leave out the modules the student has to configure (typically `vxlan`, `evpn`, sometimes `vrf` or `gateway`); add them in `solution.yml`.
    - `groups.switches` (the student's devices) and `groups.hosts` (`device: linux`, often with the `routing` module for static routes); `groups.external.members` for preconfigured devices the student doesn't configure.
    - `plugin:` — `check_evpn` when the topology configures EVPN and the student might use a device netlab can't configure, `no_bgp_vrf` when the student has to configure BGP in VRFs, `check_validate` together with `_validate_version:` when the validation tests need a netlab release newer than `version:`.

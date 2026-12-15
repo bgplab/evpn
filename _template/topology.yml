@@ -2,11 +2,11 @@
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
-version: 25.10
+version: '25.10'
 # Uncomment when the lab has validation tests (and add check_validate to the
 # plugin list if the tests need a netlab release newer than 'version')
 #_include: [ validate.yml ]
-#_validate_version: 25.12
+#_validate_version: '25.12'
 
 # check_evpn: remove VXLAN/EVPN from devices on which netlab can't configure EVPN
 # no_bgp_vrf: remove BGP from VRFs, so the student has to configure it

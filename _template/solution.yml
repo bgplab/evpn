@@ -4,9 +4,9 @@
 # to topology.yml apart from the modules and settings the student configures.
 defaults.sources.extra: [ ../../defaults.yml ]
 
-version: 25.10
+version: '25.10'
 #_include: [ validate.yml ]
-#_validate_version: 25.12
+#_validate_version: '25.12'
 
 #plugin: [ check_evpn, check_validate ]
 
