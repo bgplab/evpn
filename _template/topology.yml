@@ -1,33 +1,53 @@
-# Configure a BGP route server
+# TITLE
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
-name: CHANGE
 
-plugin: [ check_validate ]
-version: 1.8.3
+version: '25.10'
+# Uncomment when the lab has validation tests (and add check_validate to the
+# plugin list if the tests need a netlab release newer than 'version')
 #_include: [ validate.yml ]
+#_validate_version: '25.12'
+
+# check_evpn: remove VXLAN/EVPN from devices on which netlab can't configure EVPN
+# no_bgp_vrf: remove BGP from VRFs, so the student has to configure it
+#plugin: [ check_evpn, no_bgp_vrf, check_validate ]
 
 groups:
-  external:
-    members: []
+  _auto_create: True
+  switches:
+    members: [ s1, s2 ]
+  hosts:
+    members: [ h1, h2 ]
+    device: linux
+# Preconfigured devices the student doesn't configure
+#  external:
+#    members: [ x1 ]
+#    module: [ vlan, ospf, bgp, vxlan, evpn ]
 
-module: [ bgp ]
+# Preconfigured modules. Add the modules the student has to configure
+# (usually vxlan and evpn, sometimes vrf or gateway) only to solution.yml
+module: [ vlan, ospf, bgp ]
+bgp.as: 65000
 
-nodes:
-  rs:
-    bgp.as: 65000
-  isp1:
-    bgp.as: 65100
-    loopback.ipv4: 192.168.100.1/24
-  isp2:
-    bgp.as: 65103
-    loopback.ipv4: 192.168.103.1/24
-  isp3:
-    bgp.as: 65107
-    loopback.ipv4: 192.168.107.1/24
-links: []
+#vrfs:
+#  tenant:
+#    ospf: False
+
+vlans:
+  tenant:
+    id: 100
+    mode: bridge
+    links: [ h1-s1, h2-s2 ]
+
+# Custom configuration templates (<name>/<device>.j2) are deployed with
+# 'config: [ <name> ]' on a node or group
+#nodes:
+#  s1:
+#    config: [ TEMPLATE ]
+
+links: [ s1-s2 ]
 
 message: |
-  The "NAME" lab is ready.
-  Use "netlab connect c1" to connect to your router and
-  "netlab connect u2 --show" to execute show commands on u2.
+  The "TITLE" lab is ready.
+
+  Use "netlab connect" to connect to lab devices.
