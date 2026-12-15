@@ -1,3 +1,6 @@
+---
+description: "Route between VLANs extended with EVPN MAC-VRF instances, using anycast gateways on two switches that both bridge and route."
+---
 # Integrated Routing and Bridging (IRB) with EVPN MAC-VRF Instances
 
 In the [previous lab exercises](1-bridging.md), we created MAC-VRFs to extend isolated VLANs with VXLAN segments using the EVPN control plane. Now, we'll add routing to the mix: the switches using EVPN/VXLAN to extend VLANs will also route between them.

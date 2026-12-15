@@ -1,3 +1,6 @@
+---
+description: "How the Open-Source VXLAN/EVPN Configuration Labs project started (after the BGP and IS-IS labs), the tools it uses, and how you can contribute."
+---
 # About the Project
 
 In 2023, I started the [Open-Source BGP Labs project](https://bgplabs.net/) to recreate the labs I created in the early 1990s. As I [posted a status update a year later](https://blog.ipspace.net/2024/07/bgp-labs-year-later/), Henk Smit suggested I do the same for [IS-IS](https://isis.bgplabs.net/).

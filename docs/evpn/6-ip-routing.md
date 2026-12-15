@@ -1,3 +1,6 @@
+---
+description: "Implement a layer-3 VPN with EVPN IP-VRF instances, type-5 EVPN routes (RFC 9136) transit VNIs."
+---
 # VPN IP Routing in EVPN Fabrics
 
 In the [Implement VRF-Lite with EVPN/VXLAN](5-vrf-lite.md) lab exercise, you implemented an extremely awkward way of building a layer-3 VPN with EVPN. The solution required extraneous configuration (transit VLANs and MAC-VRFs) and was clearly unscalable; running a routing protocol instance per VRF is usually a bad idea.

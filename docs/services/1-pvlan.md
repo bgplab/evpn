@@ -1,3 +1,6 @@
+---
+description: "Implement a private VLAN with EVPN MAC-VRF instances and asymmetric route targets, so hosts can reach a server but not each other."
+---
 # Building a Private VLAN with EVPN/VXLAN
 
 A Private VLAN (PVLAN) is (according to [Wikipedia](https://en.wikipedia.org/wiki/Private_VLAN)) a VLAN in which devices connected to a *private* port can communicate with devices connected to *uplink* ports but not with those connected to other *private* ports.
