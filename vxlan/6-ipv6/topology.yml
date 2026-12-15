@@ -1,4 +1,4 @@
-# Running VXLAN over an IPv6-only Underlay Network
+# Running VXLAN over an IPv6-Only Underlay Network
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
@@ -37,6 +37,6 @@ links:
 - s3-s1
 
 message: |
-  The "Running VXLAN over an IPv6-only Underlay Network" lab is ready.
+  The "Running VXLAN over an IPv6-Only Underlay Network" lab is ready.
 
   Use "netlab connect" to connect to lab devices.

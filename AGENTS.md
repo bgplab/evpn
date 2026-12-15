@@ -123,7 +123,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`vxla
 - Node names are lowercase in commands (`netlab connect s1`) and uppercase in prose (S1, H1).
 - MkDocs extensions available: footnotes, abbreviations, admonitions (`!!! Tip`, `!!! Warning`), `def_list`, `attr_list` (`{#anchor}`), `sane_lists`, `smarty`, `nl2br`.
 - Printouts in fenced code blocks, usually taken from Arista EOS.
-- Keep titles consistent across the topology comment, the lab README, the docs page, `mkdocs.yml`, and the index pages.
+- Keep titles consistent across the topology comment, the lab README, the docs page, `mkdocs.yml`, and the index pages. Capitalize titles according to the Chicago Manual of Style (18th edition): capitalize the first and last words and all major words; lowercase articles (a, an, the), coordinating conjunctions (and, but, for, or, nor), *to* and *as*, and prepositions of four or fewer letters (in, on, with, over); capitalize longer prepositions (Between, Through). Capitalize both parts of hyphenated words, including words after a prefix (EVPN-Based, IPv6-Only, Intra-Subnet, Multi-Pod). Use the same capitalization when referring to another lab by its title ("the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise").
 
 ## Things to avoid
 

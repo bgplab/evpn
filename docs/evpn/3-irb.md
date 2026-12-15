@@ -75,7 +75,7 @@ You'll configure the *tenant* VRF[^SPV], IP addresses on switch VLAN interfaces,
 
 ## Configure VXLAN and EVPN
 
-Using the procedure you mastered in the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise, configure:
+Using the procedure you mastered in the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise, configure:
 
 * EVPN address family on the S1-S2 IBGP session
 * MAC-VRF for the *red* and *blue* VLANs using these parameters:
@@ -106,7 +106,7 @@ PING hb2 (172.16.11.6): 56 data bytes
 round-trip min/avg/max = 2.072/3.193/5.410 ms
 ```
 
-Use the [troubleshooting hints](1-bridging.md#tshoot) from the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise if needed (we expect you're familiar with the traditional routing between VLAN segments).
+Use the [troubleshooting hints](1-bridging.md#tshoot) from the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise if needed (we expect you're familiar with the traditional routing between VLAN segments).
 
 If the inter-VLAN forwarding (routing) fails while the intra-VLAN forwarding (bridging) works, you probably have an ARP resolution problem. Inspect the EVPN routes and the VRF ARP tables on S1 and S2 to see whether S1 and S2 have all the necessary ARP entries for the attached hosts.
 

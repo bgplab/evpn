@@ -1,4 +1,4 @@
-# Proxy ARP in EVPN MAC-VRF instances
+# Proxy ARP in EVPN MAC-VRF Instances
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 plugin: [ check_evpn, no_bgp_vrf ]

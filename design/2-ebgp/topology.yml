@@ -1,4 +1,4 @@
-# EBGP-only EVPN
+# EBGP-Only EVPN
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
@@ -35,6 +35,6 @@ links:
   - l2-spine
 
 message: |
-  The "EBGP-only EVPN" lab is ready.
+  The "EBGP-Only EVPN" lab is ready.
 
   Use "netlab connect" to connect to lab devices.

@@ -1,4 +1,4 @@
-# Extend a single VLAN segment with VXLAN
+# Extend a Single VLAN Segment with VXLAN
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
@@ -24,6 +24,6 @@ vlans:
 links: [ s1-s2 ]
 
 message: |
-  The "Extend a single VLAN segment with VXLAN" lab is ready.
+  The "Extend a Single VLAN Segment with VXLAN" lab is ready.
 
   Use "netlab connect" to connect to lab devices.

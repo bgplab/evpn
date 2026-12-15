@@ -1,4 +1,4 @@
-# Symmetric IRB with IP-VRF EVPN instances
+# Symmetric IRB with IP-VRF EVPN Instances
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
@@ -51,6 +51,6 @@ vrfs:
 links: [ s1-s2 ]
 
 message: |
-  The "Symmetric IRB with IP-VRF EVPN instances" lab is ready.
+  The "Symmetric IRB with IP-VRF EVPN Instances" lab is ready.
 
   Use "netlab connect" to connect to lab devices.

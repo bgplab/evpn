@@ -1,4 +1,4 @@
-# Extend a single VLAN segment with VXLAN
+# Extend a Single VLAN Segment with VXLAN
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
@@ -26,6 +26,6 @@ links:
   mtu: 1550
 
 message: |
-  The solution for the "Extend a single VLAN segment with VXLAN" lab is ready.
+  The solution for the "Extend a Single VLAN Segment with VXLAN" lab is ready.
   Do not cheat (you learn more if you figure things out on your own). Use this
   topology only when everything else fails.

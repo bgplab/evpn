@@ -7,7 +7,7 @@ Over a dozen VXLAN/EVPN labs are [already online](index.md), and we're working o
 
 ## EVPN Configuration
 
-Using EVPN in an IPv6-only Underlay Network
+Using EVPN in an IPv6-Only Underlay Network
 : * Build an EVPN/VXLAN fabric with IPv6 VTEP addresses
 
 ## Complex EVPN Services
