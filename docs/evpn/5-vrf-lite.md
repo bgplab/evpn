@@ -68,7 +68,7 @@ You'll implement the transport between VRF instances on S1, S2, and S3 with VXLA
 | **s3** | | |
 | Vlan100 | 192.168.100.3/24 | VLAN red (100) -> [s1,s2] (VRF: red) |
 
-* Using the procedure you mastered in the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise, create MAC-VRF instances for the *red* and *blue* VLANs.
+* Using the procedure you mastered in the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise, create MAC-VRF instances for the *red* and *blue* VLANs.
 * Enable the EVPN address family on IBGP sessions
 * Configure VRF routing protocols between S1, S2, and S3 in *red* and *blue* VRFs. Use OSPF whenever possible, and BGP as a potential fallback.
 
@@ -94,7 +94,7 @@ rtt min/avg/max/mdev = 0.827/1.222/1.768/0.315 ms, ipg/ewma 2.000/1.475 ms
 ```
 
 !!! tip
-    If needed, follow the [troubleshooting hints](1-bridging.md#tshoot) from the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise.
+    If needed, follow the [troubleshooting hints](1-bridging.md#tshoot) from the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise.
 
 * Check in-VRF routing protocol adjacences between S1, S2, and S3. On some platforms (for example, Cisco IOS/XE), the OSPF protocol might not start, or might not work properly until you fix the [missing MAC/IP routes](#ccmmr).
 

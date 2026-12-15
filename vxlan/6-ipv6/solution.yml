@@ -1,4 +1,4 @@
-# Running VXLAN over an IPv6-only Underlay Network
+# Running VXLAN over an IPv6-Only Underlay Network
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
@@ -39,7 +39,7 @@ links:
 - s3-s1
 
 message: |
-  The solution for the "Running VXLAN over an IPv6-only underlay network" lab is
+  The solution for the "Running VXLAN over an IPv6-Only Underlay Network" lab is
   ready. Do not cheat (you learn more if you figure things out on your own). Use
   this topology only when everything else fails.
 

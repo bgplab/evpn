@@ -1,6 +1,6 @@
-# Symmetric IRB with IP-VRF EVPN instances
+# Symmetric IRB with IP-VRF EVPN Instances
 
-In the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise, you learned how to configure a MAC-VRF instance to enable bridging across a VXLAN segment with the EVPN control plane. In the [VPN IP Routing in EVPN Fabrics](6-ip-routing.md) one, you used an IP-VRF instance to implement IP routing for a tenant network. Can we combine the two approaches? Definitely, you'll master that in this lab exercise.
+In the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise, you learned how to configure a MAC-VRF instance to enable bridging across a VXLAN segment with the EVPN control plane. In the [VPN IP Routing in EVPN Fabrics](6-ip-routing.md) one, you used an IP-VRF instance to implement IP routing for a tenant network. Can we combine the two approaches? Definitely, you'll master that in this lab exercise.
 
 ![Lab topology](topology-symm-irb.png)
 
@@ -40,7 +40,7 @@ Assuming you already [set up your lab infrastructure](../1-setup.md):
 Use the following steps to configure S1 and S2:
 
 * Configure the anycast first-hop gateway (`172.16.11.42`) in the *red* VLAN using what you've learned in the [Integrated Routing and Bridging (IRB) with EVPN](3-irb.md) exercise
-* Using the process you've mastered in the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise, enable EVPN and configure a MAC-VRF instance for the *red* VLAN.
+* Using the process you've mastered in the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise, enable EVPN and configure a MAC-VRF instance for the *red* VLAN.
 
 | Parameter     | Value     |
 |---------------|----------:|

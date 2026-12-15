@@ -1,7 +1,7 @@
-# Routing between VXLAN segments
+# Routing Between VXLAN Segments
 
 This directory contains the *netlab* topology file for the
 
-**[Routing between VXLAN segments](../../docs/vxlan/3-irb.md)** lab.
+**[Routing Between VXLAN Segments](../../docs/vxlan/3-irb.md)** lab.
 
 ![](../../docs/vxlan/topology-irb.png)

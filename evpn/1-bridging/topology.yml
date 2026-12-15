@@ -1,4 +1,4 @@
-# Build an EVPN-based MAC-VRF instance
+# Build an EVPN-Based MAC-VRF Instance
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
@@ -25,6 +25,6 @@ vlans:
 links: [ s1-s2 ]
 
 message: |
-  The "Build an EVPN-based MAC-VRF instance" lab is ready.
+  The "Build an EVPN-Based MAC-VRF Instance" lab is ready.
 
   Use "netlab connect" to connect to lab devices.

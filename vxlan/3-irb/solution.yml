@@ -1,4 +1,4 @@
-# Routing between VXLAN segments
+# Routing Between VXLAN Segments
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
@@ -54,5 +54,5 @@ nodes:
 links: [ s1-s2 ]
 
 message: |
-  The "Routing between VXLAN segments" lab is ready.
+  The "Routing Between VXLAN Segments" lab is ready.
   Use "netlab connect" to connect to lab devices.

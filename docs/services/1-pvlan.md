@@ -6,7 +6,7 @@ For example, in the lab topology we'll be using, H1 and H2 can communicate with 
 
 ![Lab topology](topology-pvlan.png)
 
-In this lab exercise, you'll implement the private VLAN using the concepts you mastered in the [Build an EVPN-based MAC-VRF instance](../evpn/1-bridging.md) exercise, but using slightly different route targets.
+In this lab exercise, you'll implement the private VLAN using the concepts you mastered in the [Build an EVPN-Based MAC-VRF Instance](../evpn/1-bridging.md) exercise, but using slightly different route targets.
 
 ### Device Requirements {#req}
 
@@ -65,7 +65,7 @@ The required route targets are summarized in the following table:
 
 ## Troubleshooting
 
-Start with the [troubleshooting hints](../evpn/1-bridging.md#tshoot) from the [Build an EVPN-based MAC-VRF instance](../evpn/1-bridging.md) lab exercise, then focus on the PVLAN-specific EVPN routes:
+Start with the [troubleshooting hints](../evpn/1-bridging.md#tshoot) from the [Build an EVPN-Based MAC-VRF Instance](../evpn/1-bridging.md) lab exercise, then focus on the PVLAN-specific EVPN routes:
 
 * Inspect the EVPN IMET (type-3) routes. Each switch should have three IMET routes (one per switch). Two of those routes (S1/S2) should have route target 65000:200, the third one (S3) should have route target 65000:201. All three routes should have the same VXLAN VNI.
 
