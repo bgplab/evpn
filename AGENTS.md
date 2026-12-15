@@ -24,7 +24,7 @@ There is no application code to build; the "code" is YAML topologies, Jinja2 tem
 | `docs/1-setup.md`, `docs/4-codespaces.md`, `docs/img/` | Installation and GitHub Codespaces instructions (and their screenshots). |
 | `docs/99-about.md` | Project history. |
 | `defaults.yml` | Project-wide netlab defaults pulled in by every topology (`defaults.sources.extra`): default device (`eos`), provider (`clab`), external-device group (`frr`), hosts (`linux`), plugin search path. |
-| `plugin/` | Project netlab plugins: `check_evpn` (removes the `vxlan`/`evpn` modules from devices on which netlab can't configure EVPN and tells the user to configure them manually), `check_validate` (removes validation tests when the netlab release is older than `_validate_version`), `no_bgp_vrf` (removes BGP from VRF definitions, so the student has to configure it). |
+| `plugin/` | Project netlab plugins: `check_evpn` (removes the `vxlan`/`evpn` modules from devices on which netlab can't configure EVPN and tells the user to configure them manually), `no_bgp_vrf` (removes BGP from VRF definitions, so the student has to configure it). |
 | `_template/` | Starting point for a new lab: `topology.yml`, `solution.yml`, `validate.yml` (a two-switch EVPN MAC-VRF lab based on `evpn/1-bridging`, with commented-out optional elements), `README.md` (lab directory README), and `index.md` (docs page skeleton with the sample text and reference tables for the template topology, commented-out optional sections, and the "still under development" tip for unfinished labs). Placeholders: `TITLE` (lab title), `CATEGORY` (`evpn`), `LAB` (`1-bridging`), `SLUG` (`bridging`, used in image names), `TEMPLATE` (custom configuration template name). |
 | `mkdocs.yml` | Site configuration and **explicit navigation**; also enables the `llms.txt` hook (see below). |
 | `_mkdocs_theme/` | Git submodule (`bgplab/mkdocs-theme`) with the custom MkDocs theme, shared with the other bgplabs.net sites. |
@@ -37,7 +37,7 @@ Some labs carry extra files in their directory: custom configuration templates t
 
 ### Running a lab
 
-Requirements: netlab (25.10 or later; every lab sets `version: 25.10`), plus Docker/containerlab (default provider `clab`) or libvirt/VirtualBox. FRRouting can't be used as the lab switch (no data-plane VLAN/VXLAN configuration); the default switch is Arista EOS. See `docs/1-setup.md`.
+Requirements: netlab (25.10 or later; every lab sets `version: '25.10'`), plus Docker/containerlab (default provider `clab`) or libvirt/VirtualBox. FRRouting or VyOS can't be used as the lab switch in GitHub Codespaces (no VXLAN kernel driver); the default switch is Arista EOS. See `docs/1-setup.md`.
 
 ```bash
 cd evpn/1-bridging        # any lab directory
@@ -86,10 +86,10 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`vxla
 2. **`topology.yml`**:
    - First line: a comment with the lab title (must match the docs title).
    - `defaults.sources.extra: [ ../../defaults.yml ]`.
-   - `version: '25.10'` (or the newer netlab release the lab needs). Quote `version` and `_validate_version` values: unquoted, YAML reads `25.10` as the float `25.1`.
+   - `version: '25.10'` (or the newer netlab release the lab or its validation tests need). Quote the value: unquoted, YAML reads `25.10` as the float `25.1`.
    - `module:` — the modules netlab preconfigures (usually `vlan`, `ospf`, `bgp`). Leave out the modules the student has to configure (typically `vxlan`, `evpn`, sometimes `vrf` or `gateway`); add them in `solution.yml`.
    - `groups.switches` (the student's devices) and `groups.hosts` (`device: linux`, often with the `routing` module for static routes); `groups.external.members` for preconfigured devices the student doesn't configure.
-   - `plugin:` — `check_evpn` when the topology configures EVPN and the student might use a device netlab can't configure, `no_bgp_vrf` when the student has to configure BGP in VRFs, `check_validate` together with `_validate_version:` when the validation tests need a netlab release newer than `version:`.
+   - `plugin:` — `check_evpn` when the topology configures EVPN and the student might use a device netlab can't configure, `no_bgp_vrf` when the student has to configure BGP in VRFs.
    - `_include: [ validate.yml ]` when you have validation tests (leave the commented-out `#_include` line otherwise).
    - Use **netlab features** (`vlans`, `vrfs`, `vxlan.*`, `evpn.*`, `gateway.*` attributes) instead of custom configuration templates whenever possible.
    - Custom device config goes into `<name>/<device>.j2` inside the lab directory and is referenced with `config: [ <name> ]` on the node or group (or deployed by the student with `netlab config <name>`).

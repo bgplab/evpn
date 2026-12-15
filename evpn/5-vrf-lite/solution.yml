@@ -2,9 +2,9 @@
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
-version: 25.10
+version: '25.10'
 #_include: [ validate.yml ]
-plugin: [ check_validate, no_bgp_vrf ]
+plugin: [ no_bgp_vrf ]
 
 module: [ vrf, ospf, bgp, vlan, vxlan, evpn ]
 bgp.as: 65000
