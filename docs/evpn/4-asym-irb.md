@@ -1,3 +1,6 @@
+---
+description: "Use asymmetric IRB to route between VLANs that aren't present on every switch, and see why it's a bad fit for sparsely connected hosts."
+---
 # EVPN Asymmetric Integrated Routing and Bridging
 
 In the [previous lab exercise](3-irb.md), we created an EVPN-based VRF that connected two stretched VLANs. We had an easy task because hosts from every VLAN were connected to every switch. Can you use the same trick if the hosts are sparsely connected (like in the lab topology we'll use in this exercise)?

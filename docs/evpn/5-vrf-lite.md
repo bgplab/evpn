@@ -1,3 +1,6 @@
+---
+description: "Build a VRF-Lite service over transit VXLAN segments with the EVPN control plane, running a routing protocol in each VRF between the edge switches."
+---
 # Implement VRF-Lite with EVPN/VXLAN
 
 In the [Implement VRF-Lite with VXLAN](../vxlan/5-vrf-lite.md) lab exercise, you learned how you can use VXLAN segments (acting as transit VLANs) to build a VRF-Lite service. In this lab exercise, we'll do exactly the same, but use the EVPN control plane for the transit VXLAN segments.

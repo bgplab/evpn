@@ -1,3 +1,6 @@
+---
+description: "Use VXLAN with static ingress replication to extend a single VLAN between two switches across an IP-only underlay network."
+---
 # Extend a Single VLAN Segment with VXLAN
 
 VXLAN is a data-plane-only technology that encapsulates Ethernet frames in UDP packets (using the VXLAN header defined in the [RFC  7348](https://datatracker.ietf.org/doc/html/rfc7348) as the shim between the two). In this lab exercise, you'll use VXLAN (*overlay* network) to extend a single VLAN across an IP-only backbone (*underlay* network):

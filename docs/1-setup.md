@@ -1,5 +1,6 @@
 ---
 title: Installation and Setup
+description: "Install netlab and set up the VXLAN/EVPN labs: choose the lab switches, the external devices, and the virtualization environment (containers or VMs)."
 ---
 # Software Installation and Lab Setup
 

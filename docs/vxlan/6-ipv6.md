@@ -1,3 +1,6 @@
+---
+description: "Find out whether your device supports VXLAN over IPv6: extend a VLAN across three switches connected by an IPv6-only underlay network."
+---
 # Running VXLAN over an IPv6-Only Underlay Network
 
 While [RFC 7348](https://datatracker.ietf.org/doc/html/rfc7348) specifies VXLAN transport over IPv4 and IPv6, very few vendors implemented VXLAN over IPv6. That unfortunate situation is slowly changing with the advent of IPv6-only data centers (and related customer pressure), leading to several implementations of VXLAN over IPv6. Does your device support it? You'll find out in this lab exercise.
