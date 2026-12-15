@@ -1,5 +1,6 @@
 ---
 title: Labs Overview
+description: "Hands-on VXLAN and EVPN lab exercises built with netlab: VXLAN, EVPN bridging and routing, complex EVPN services, and EVPN designs on many platforms."
 ---
 # Open-Source VXLAN/EVPN Configuration Labs
 

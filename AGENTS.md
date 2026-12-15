@@ -61,7 +61,7 @@ mkdocs serve                         # live preview at http://127.0.0.1:8000
 mkdocs build --strict                # writes the site to _html/
 ```
 
-The `_mkdocs_theme/hooks/llmstxt.py` hook (enabled in `mkdocs.yml`) publishes the Markdown source of every page next to its HTML page, adds a `<link rel="alternate" type="text/markdown">` to every page, and generates `/llms.txt` from the navigation. Its settings are in `extra.llmstxt` in `mkdocs.yml`; the "Upcoming" nav section is listed as optional. A page's description in `llms.txt` is its first top-level paragraph, so start every page with a paragraph that summarizes it.
+The `_mkdocs_theme/hooks/llmstxt.py` hook (enabled in `mkdocs.yml`) publishes the Markdown source of every page next to its HTML page, adds a `<link rel="alternate" type="text/markdown">` to every page, and generates `/llms.txt` from the navigation. Its settings are in `extra.llmstxt` in `mkdocs.yml`; the "Upcoming" nav section is listed as optional. A page's description in `llms.txt` (and in its `<meta name="description">` element) is the `description` field of its YAML front matter or (when there is none) its first top-level paragraph, so start every page with a paragraph that summarizes it. Add a `description` (at most 160 characters, so search engines don't truncate it) when the first paragraph doesn't work as a summary (for example, when it ends with a colon introducing a list). Quote the value: MkDocs silently renders invalid front matter (for example, an unquoted value containing `: `) as page text.
 
 ### Checks
 

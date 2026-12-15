@@ -1,3 +1,6 @@
+---
+description: "Use VXLAN segments instead of routed point-to-point VLANs to build a VRF-Lite design with two VRFs, three switches, and a core router. An expert-level lab."
+---
 # Implement VRF-Lite with VXLAN
 
 VRF-Lite is a design in which the virtual routing domains (VRFs) are built with additional point-to-point virtual links (usually VLAN segments) between network devices. For example, you'd need these VLANs in the following lab topology:
