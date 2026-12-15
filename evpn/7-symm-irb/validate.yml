@@ -1,3 +1,4 @@
+---
 ospf:
   description: Check OSPF session between S1 and S2
   fail: There is no OSPF session between S1 and S2

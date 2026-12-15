@@ -5,9 +5,9 @@
 defaults.sources.extra: [ ../../defaults.yml ]
 
 version: '25.10'
-#_include: [ validate.yml ]
+# _include: [ validate.yml ]
 
-#plugin: [ check_evpn ]
+# plugin: [ check_evpn ]
 
 groups:
   _auto_create: True
