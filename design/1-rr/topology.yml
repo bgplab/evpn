@@ -3,7 +3,7 @@
 defaults.sources.extra: [ ../../defaults.yml ]
 plugin: [ check_evpn ]
 
-version: 25.10
+version: '25.10'
 #_include: [ validate.yml ]
 
 groups:

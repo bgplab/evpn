@@ -2,9 +2,8 @@
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
-version: 25.10
+version: '25.10'
 #_include: [ validate.yml ]
-plugin: [ check_validate ]
 
 module: [ vrf, ospf ]
 

@@ -8,7 +8,7 @@ addressing:
     ipv6: 2001:db8:101::/48
     ipv4: False
 
-version: 25.10
+version: '25.10'
 #_include: [ validate.yml ]
 
 groups:
