@@ -28,7 +28,8 @@ extra:
   other:
     'BGP': 'https://bgplabs.net/'
     'IS-IS': 'https://isis.bgplabs.net/'
-    'SR-MPLS': 'https://github.com/ipspace/sr-workshop'
+    'SR-MPLS': 'https://sr-mpls.bgplabs.net/'
+    'SRv6': 'https://srv6.bgplabs.net/'
 copyright: (C) 2025–2026 Ivan Pepelnjak (ipSpace.net AG)
 plugins:
 - search
