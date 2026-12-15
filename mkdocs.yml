@@ -51,15 +51,15 @@ nav:
 - "EVPN":
   - evpn/1-bridging.md
   - evpn/2-complex.md
-  - evpn/3-irb.md
-  - evpn/4-asym-irb.md
+  - "IRB with EVPN MAC-VRF Instances": evpn/3-irb.md
+  - "EVPN Asymmetric IRB": evpn/4-asym-irb.md
   - evpn/5-vrf-lite.md
   - evpn/6-ip-routing.md
   - evpn/7-symm-irb.md
   - evpn/8-proxy-arp.md
   - evpn/9-arp-routes.md
 - "Services":
-  - services/1-pvlan.md
+  - "Private VLANs": services/1-pvlan.md
 - "Designs":
   - design/1-rr.md
   - "EBGP-Only EVPN": design/2-ebgp.md
