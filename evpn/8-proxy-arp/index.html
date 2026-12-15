@@ -4,7 +4,7 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
+        <meta name="description" content="Use the MAC and IP addresses in EVPN MAC/IP routes to implement proxy ARP (ARP suppression) and reduce ARP flooding in EVPN MAC-VRF instances.">
         <meta name="author" content="Ivan Pepelnjak, ipSpace.net AG">
         <link rel="canonical" href="https://evpn.bgplabs.net/evpn/8-proxy-arp/">
         <link rel="shortcut icon" href="../../img/favicon.ico">
@@ -69,7 +69,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing between VXLAN Segments</a>
+    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing Between VXLAN Segments</a>
 </li>
                                     
 <li>
@@ -81,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-only Underlay Network</a>
+    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-Only Underlay Network</a>
 </li>
                                 </ul>
                             </li>
@@ -90,7 +90,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../1-bridging/" class="dropdown-item">Build an EVPN-based MAC-VRF instance</a>
+    <a href="../1-bridging/" class="dropdown-item">Build an EVPN-Based MAC-VRF Instance</a>
 </li>
                                     
 <li>
@@ -98,11 +98,11 @@
 </li>
                                     
 <li>
-    <a href="../3-irb/" class="dropdown-item">Integrated Routing and Bridging (IRB) with EVPN</a>
+    <a href="../3-irb/" class="dropdown-item">IRB with EVPN MAC-VRF Instances</a>
 </li>
                                     
 <li>
-    <a href="../4-asym-irb/" class="dropdown-item">EVPN Asymmetric Integrated Routing and Bridging</a>
+    <a href="../4-asym-irb/" class="dropdown-item">EVPN Asymmetric IRB</a>
 </li>
                                     
 <li>
@@ -114,7 +114,7 @@
 </li>
                                     
 <li>
-    <a href="../7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN instances</a>
+    <a href="../7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN Instances</a>
 </li>
                                     
 <li>
@@ -131,7 +131,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../../services/1-pvlan/" class="dropdown-item">Building a Private VLAN with EVPN/VXLAN</a>
+    <a href="../../services/1-pvlan/" class="dropdown-item">Private VLANs</a>
 </li>
                                 </ul>
                             </li>
@@ -302,7 +302,7 @@
 </ul>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>Your lab won&rsquo;t have the EVPN address family in IBGP sessions, VXLAN configuration, or MAC-VRF configuration if <em>netlab</em> can&rsquo;t configure them on your device. In that case, use the procedure you&rsquo;ve mastered in the <a href="../1-bridging/">Build an EVPN-based MAC-VRF instance</a> lab exercise to configure them.</p>
+<p>Your lab won&rsquo;t have the EVPN address family in IBGP sessions, VXLAN configuration, or MAC-VRF configuration if <em>netlab</em> can&rsquo;t configure them on your device. In that case, use the procedure you&rsquo;ve mastered in the <a href="../1-bridging/">Build an EVPN-Based MAC-VRF Instance</a> lab exercise to configure them.</p>
 </div>
 <h2 id="establishing-the-baseline">Establishing the Baseline</h2>
 <p>You might want to observe the ARP traffic between H1 and H2 before starting device configuration:</p>

@@ -37,7 +37,7 @@ Assuming you already [set up your lab infrastructure](../1-setup.md):
 * An IP-VRF with transit VNI 7000 is configured for the *tenant* VRF using import- and export route target `65000:1`
 
 !!! warning
-    Your lab won't have the EVPN address family on IBGP sessions, VXLAN configuration, MAC-VRF, or IP-VRF configuration if _netlab_ can't configure them on your device. In that case, use the procedure you've mastered in the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise to configure the EVPN address family and MAC-VRF, and the configuration steps from the [VPN IP Routing in EVPN Fabrics](6-ip-routing.md) lab exercise to configure the IP-VRF.
+    Your lab won't have the EVPN address family on IBGP sessions, VXLAN configuration, MAC-VRF, or IP-VRF configuration if _netlab_ can't configure them on your device. In that case, use the procedure you've mastered in the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise to configure the EVPN address family and MAC-VRF, and the configuration steps from the [VPN IP Routing in EVPN Fabrics](6-ip-routing.md) lab exercise to configure the IP-VRF.
 
 ## Establishing the Baseline
 

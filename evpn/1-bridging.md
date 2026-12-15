@@ -1,4 +1,4 @@
-# Build an EVPN-based MAC-VRF instance
+# Build an EVPN-Based MAC-VRF Instance
 
 By completing the [VXLAN lab exercises](../index.md#vxlan), you learned how to configure the transport of Ethernet frames across an IP network. Those solutions lacked a control plane; you had to manually configure the remote VTEPs, and the VXLAN-based network relied on data-plane learning to establish the mapping between MAC addresses and VTEPs. In this lab exercise, you'll add EVPN control plane (another BGP address family) to the VXLAN network:
 

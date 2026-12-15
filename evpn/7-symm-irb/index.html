@@ -4,11 +4,11 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
+        <meta name="description" content="In the Build an EVPN-Based MAC-VRF Instance lab exercise, you learned how to configure a MAC-VRF instance to enable bridging across a VXLAN segment with the...">
         <meta name="author" content="Ivan Pepelnjak, ipSpace.net AG">
         <link rel="canonical" href="https://evpn.bgplabs.net/evpn/7-symm-irb/">
         <link rel="shortcut icon" href="../../img/favicon.ico">
-  <title>Symmetric IRB with IP-VRF EVPN instances &#171; VXLAN and EVPN Labs</title>
+  <title>Symmetric IRB with IP-VRF EVPN Instances &#171; VXLAN and EVPN Labs</title>
         <link href="../../css/bootstrap.min.css" rel="stylesheet">
         <link href="../../css/fontawesome.min.css" rel="stylesheet">
         <link href="../../css/brands.min.css" rel="stylesheet">
@@ -69,7 +69,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing between VXLAN Segments</a>
+    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing Between VXLAN Segments</a>
 </li>
                                     
 <li>
@@ -81,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-only Underlay Network</a>
+    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-Only Underlay Network</a>
 </li>
                                 </ul>
                             </li>
@@ -90,7 +90,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../1-bridging/" class="dropdown-item">Build an EVPN-based MAC-VRF instance</a>
+    <a href="../1-bridging/" class="dropdown-item">Build an EVPN-Based MAC-VRF Instance</a>
 </li>
                                     
 <li>
@@ -98,11 +98,11 @@
 </li>
                                     
 <li>
-    <a href="../3-irb/" class="dropdown-item">Integrated Routing and Bridging (IRB) with EVPN</a>
+    <a href="../3-irb/" class="dropdown-item">IRB with EVPN MAC-VRF Instances</a>
 </li>
                                     
 <li>
-    <a href="../4-asym-irb/" class="dropdown-item">EVPN Asymmetric Integrated Routing and Bridging</a>
+    <a href="../4-asym-irb/" class="dropdown-item">EVPN Asymmetric IRB</a>
 </li>
                                     
 <li>
@@ -114,7 +114,7 @@
 </li>
                                     
 <li>
-    <a href="./" class="dropdown-item active" aria-current="page">Symmetric IRB with IP-VRF EVPN instances</a>
+    <a href="./" class="dropdown-item active" aria-current="page">Symmetric IRB with IP-VRF EVPN Instances</a>
 </li>
                                     
 <li>
@@ -131,7 +131,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../../services/1-pvlan/" class="dropdown-item">Building a Private VLAN with EVPN/VXLAN</a>
+    <a href="../../services/1-pvlan/" class="dropdown-item">Private VLANs</a>
 </li>
                                 </ul>
                             </li>
@@ -199,7 +199,7 @@
     <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary" style="margin-bottom: 1em;">
       <ul class="nav flex-column">
           
-      <li class="nav-item" data-level="1"><a href="#symmetric-irb-with-ip-vrf-evpn-instances" class="nav-link">Symmetric IRB with IP-VRF EVPN instances</a>
+      <li class="nav-item" data-level="1"><a href="#symmetric-irb-with-ip-vrf-evpn-instances" class="nav-link">Symmetric IRB with IP-VRF EVPN Instances</a>
         <ul class="nav flex-column">
       <li class="nav-item" data-level="3"><a href="#req" class="nav-link">Device Requirements</a>
         <ul class="nav flex-column">
@@ -272,8 +272,8 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="symmetric-irb-with-ip-vrf-evpn-instances">Symmetric IRB with IP-VRF EVPN instances</h1>
-<p>In the <a href="../1-bridging/">Build an EVPN-based MAC-VRF instance</a> lab exercise, you learned how to configure a MAC-VRF instance to enable bridging across a VXLAN segment with the EVPN control plane. In the <a href="../6-ip-routing/">VPN IP Routing in EVPN Fabrics</a> one, you used an IP-VRF instance to implement IP routing for a tenant network. Can we combine the two approaches? Definitely, you&rsquo;ll master that in this lab exercise.</p>
+<h1 id="symmetric-irb-with-ip-vrf-evpn-instances">Symmetric IRB with IP-VRF EVPN Instances</h1>
+<p>In the <a href="../1-bridging/">Build an EVPN-Based MAC-VRF Instance</a> lab exercise, you learned how to configure a MAC-VRF instance to enable bridging across a VXLAN segment with the EVPN control plane. In the <a href="../6-ip-routing/">VPN IP Routing in EVPN Fabrics</a> one, you used an IP-VRF instance to implement IP routing for a tenant network. Can we combine the two approaches? Definitely, you&rsquo;ll master that in this lab exercise.</p>
 <p><img alt="Lab topology" src="../topology-symm-irb.png" /></p>
 <p>To build a network for our tenant, you could use <a href="../4-asym-irb/">asymmetric IRB</a>: extend the <em>blue</em> VLAN to S2, extend the <em>green</em> VLAN to S1, and create three MAC-VRF instances. We&rsquo;ll use a much better approach: we&rsquo;ll configure a MAC-VRF instance to extend the <em>red</em> VLAN and an EVPN IP-VRF instance with a transit VXLAN segment to route between the three VLANs.</p>
 <div class="admonition tip">
@@ -307,8 +307,8 @@
 <h2 id="configuration-guidelines">Configuration Guidelines</h2>
 <p>Use the following steps to configure S1 and S2:</p>
 <ul>
-<li>Configure the anycast first-hop gateway (<code>172.16.11.42</code>) in the <em>red</em> VLAN using what you&rsquo;ve learned in the <a href="../3-irb/">Integrated Routing and Bridging (IRB) with EVPN</a> exercise</li>
-<li>Using the process you&rsquo;ve mastered in the <a href="../1-bridging/">Build an EVPN-based MAC-VRF instance</a> lab exercise, enable EVPN and configure a MAC-VRF instance for the <em>red</em> VLAN.</li>
+<li>Configure the anycast first-hop gateway (<code>172.16.11.42</code>) in the <em>red</em> VLAN using what you&rsquo;ve learned in the <a href="../3-irb/">Integrated Routing and Bridging (IRB) with EVPN MAC-VRF Instances</a> exercise</li>
+<li>Using the process you&rsquo;ve mastered in the <a href="../1-bridging/">Build an EVPN-Based MAC-VRF Instance</a> lab exercise, enable EVPN and configure a MAC-VRF instance for the <em>red</em> VLAN.</li>
 </ul>
 <table>
 <thead>
@@ -426,7 +426,7 @@ Gateway of last resort is not set
 <li>Routing within the <em>tenant</em> VRF uses an IP-VRF instance</li>
 <li>Both switches act as first-hop gateways for the attached hosts</li>
 </ul>
-<p><img alt="Lab topology" src="../topology-symm-irb.png" /></p>
+<p><img alt="Lab topology" src="../packet-flow-symm-irb.png" /></p>
 <p>That setup results in the following forwarding paths:</p>
 <table>
 <thead>

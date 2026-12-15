@@ -4,11 +4,11 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
+        <meta name="description" content="By completing the VXLAN lab exercises, you learned how to configure the transport of Ethernet frames across an IP network.">
         <meta name="author" content="Ivan Pepelnjak, ipSpace.net AG">
         <link rel="canonical" href="https://evpn.bgplabs.net/evpn/1-bridging/">
         <link rel="shortcut icon" href="../../img/favicon.ico">
-  <title>Build an EVPN-based MAC-VRF instance &#171; VXLAN and EVPN Labs</title>
+  <title>Build an EVPN-Based MAC-VRF Instance &#171; VXLAN and EVPN Labs</title>
         <link href="../../css/bootstrap.min.css" rel="stylesheet">
         <link href="../../css/fontawesome.min.css" rel="stylesheet">
         <link href="../../css/brands.min.css" rel="stylesheet">
@@ -69,7 +69,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing between VXLAN Segments</a>
+    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing Between VXLAN Segments</a>
 </li>
                                     
 <li>
@@ -81,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-only Underlay Network</a>
+    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-Only Underlay Network</a>
 </li>
                                 </ul>
                             </li>
@@ -90,7 +90,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="./" class="dropdown-item active" aria-current="page">Build an EVPN-based MAC-VRF instance</a>
+    <a href="./" class="dropdown-item active" aria-current="page">Build an EVPN-Based MAC-VRF Instance</a>
 </li>
                                     
 <li>
@@ -98,11 +98,11 @@
 </li>
                                     
 <li>
-    <a href="../3-irb/" class="dropdown-item">Integrated Routing and Bridging (IRB) with EVPN</a>
+    <a href="../3-irb/" class="dropdown-item">IRB with EVPN MAC-VRF Instances</a>
 </li>
                                     
 <li>
-    <a href="../4-asym-irb/" class="dropdown-item">EVPN Asymmetric Integrated Routing and Bridging</a>
+    <a href="../4-asym-irb/" class="dropdown-item">EVPN Asymmetric IRB</a>
 </li>
                                     
 <li>
@@ -114,7 +114,7 @@
 </li>
                                     
 <li>
-    <a href="../7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN instances</a>
+    <a href="../7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN Instances</a>
 </li>
                                     
 <li>
@@ -131,7 +131,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../../services/1-pvlan/" class="dropdown-item">Building a Private VLAN with EVPN/VXLAN</a>
+    <a href="../../services/1-pvlan/" class="dropdown-item">Private VLANs</a>
 </li>
                                 </ul>
                             </li>
@@ -199,7 +199,7 @@
     <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary" style="margin-bottom: 1em;">
       <ul class="nav flex-column">
           
-      <li class="nav-item" data-level="1"><a href="#build-an-evpn-based-mac-vrf-instance" class="nav-link">Build an EVPN-based MAC-VRF instance</a>
+      <li class="nav-item" data-level="1"><a href="#build-an-evpn-based-mac-vrf-instance" class="nav-link">Build an EVPN-Based MAC-VRF Instance</a>
         <ul class="nav flex-column">
       <li class="nav-item" data-level="3"><a href="#req" class="nav-link">Device Requirements</a>
         <ul class="nav flex-column">
@@ -272,7 +272,7 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="build-an-evpn-based-mac-vrf-instance">Build an EVPN-based MAC-VRF instance</h1>
+<h1 id="build-an-evpn-based-mac-vrf-instance">Build an EVPN-Based MAC-VRF Instance</h1>
 <p>By completing the <a href="../../#vxlan">VXLAN lab exercises</a>, you learned how to configure the transport of Ethernet frames across an IP network. Those solutions lacked a control plane; you had to manually configure the remote VTEPs, and the VXLAN-based network relied on data-plane learning to establish the mapping between MAC addresses and VTEPs. In this lab exercise, you&rsquo;ll add EVPN control plane (another BGP address family) to the VXLAN network:</p>
 <p><img alt="Lab topology" src="../topology-bridging.png" /></p>
 <h3 id="req">Device Requirements</h3>

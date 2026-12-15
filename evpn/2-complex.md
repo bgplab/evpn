@@ -1,6 +1,9 @@
+---
+description: "Use EVPN to extend several VLANs, where some VLANs aren't present on all switches and one bridge domain uses different VLAN tags on different switches."
+---
 # More Complex EVPN/VXLAN Bridging Scenario
 
-After finishing the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise, let's do a slightly more complex scenario:
+After finishing the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise, let's do a slightly more complex scenario:
 
 * We're extending several VLANs across an underlay network;
 * Some VLANs are not present on all switches;
@@ -54,7 +57,7 @@ Assuming you already [set up your lab infrastructure](../1-setup.md):
 
 ## Configuration Tasks
 
-Using the commands you mastered in the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise:
+Using the commands you mastered in the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise:
 
 * Enable EVPN address family on the IBGP sessions
 * Configure VLAN-to-VXLAN mapping on all switches using these VNIs:
@@ -146,7 +149,7 @@ Done? Let's [add routing (inter-VLAN forwarding) to the mix](3-irb.md).
 |  | Ethernet1 | 10.1.0.6/30 | s2 |
 |  | Ethernet2 | 10.1.0.10/30 | s1 |
 
-### IBGP sessions {#bgp}
+### IBGP Sessions {#bgp}
 
 | Node | Router ID/<br />Neighbor | Router AS/<br />Neighbor AS | Neighbor IPv4 |
 |------|------------------|---------------------:|--------------:|

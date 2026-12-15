@@ -4,7 +4,7 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
+        <meta name="description" content="Use EVPN to extend several VLANs, where some VLANs aren&#39;t present on all switches and one bridge domain uses different VLAN tags on different switches.">
         <meta name="author" content="Ivan Pepelnjak, ipSpace.net AG">
         <link rel="canonical" href="https://evpn.bgplabs.net/evpn/2-complex/">
         <link rel="shortcut icon" href="../../img/favicon.ico">
@@ -69,7 +69,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing between VXLAN Segments</a>
+    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing Between VXLAN Segments</a>
 </li>
                                     
 <li>
@@ -81,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-only Underlay Network</a>
+    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-Only Underlay Network</a>
 </li>
                                 </ul>
                             </li>
@@ -90,7 +90,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../1-bridging/" class="dropdown-item">Build an EVPN-based MAC-VRF instance</a>
+    <a href="../1-bridging/" class="dropdown-item">Build an EVPN-Based MAC-VRF Instance</a>
 </li>
                                     
 <li>
@@ -98,11 +98,11 @@
 </li>
                                     
 <li>
-    <a href="../3-irb/" class="dropdown-item">Integrated Routing and Bridging (IRB) with EVPN</a>
+    <a href="../3-irb/" class="dropdown-item">IRB with EVPN MAC-VRF Instances</a>
 </li>
                                     
 <li>
-    <a href="../4-asym-irb/" class="dropdown-item">EVPN Asymmetric Integrated Routing and Bridging</a>
+    <a href="../4-asym-irb/" class="dropdown-item">EVPN Asymmetric IRB</a>
 </li>
                                     
 <li>
@@ -114,7 +114,7 @@
 </li>
                                     
 <li>
-    <a href="../7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN instances</a>
+    <a href="../7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN Instances</a>
 </li>
                                     
 <li>
@@ -131,7 +131,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../../services/1-pvlan/" class="dropdown-item">Building a Private VLAN with EVPN/VXLAN</a>
+    <a href="../../services/1-pvlan/" class="dropdown-item">Private VLANs</a>
 </li>
                                 </ul>
                             </li>
@@ -239,7 +239,7 @@
         <ul class="nav flex-column">
         </ul>
       </li>
-      <li class="nav-item" data-level="3"><a href="#bgp" class="nav-link">IBGP sessions</a>
+      <li class="nav-item" data-level="3"><a href="#bgp" class="nav-link">IBGP Sessions</a>
         <ul class="nav flex-column">
         </ul>
       </li>
@@ -269,7 +269,7 @@
                     <div class="col-md-9" role="main">
 
 <h1 id="more-complex-evpnvxlan-bridging-scenario">More Complex EVPN/VXLAN Bridging Scenario</h1>
-<p>After finishing the <a href="../1-bridging/">Build an EVPN-based MAC-VRF instance</a> lab exercise, let&rsquo;s do a slightly more complex scenario:</p>
+<p>After finishing the <a href="../1-bridging/">Build an EVPN-Based MAC-VRF Instance</a> lab exercise, let&rsquo;s do a slightly more complex scenario:</p>
 <ul>
 <li>We&rsquo;re extending several VLANs across an underlay network;</li>
 <li>Some VLANs are not present on all switches;</li>
@@ -344,7 +344,7 @@
 <li>The switches have IBGP sessions between their loopback interfaces. These sessions are currently configured to exchange IPv4 prefixes (<a href="#bgp">details</a>).</li>
 </ul>
 <h2 id="configuration-tasks">Configuration Tasks</h2>
-<p>Using the commands you mastered in the <a href="../1-bridging/">Build an EVPN-based MAC-VRF instance</a> lab exercise:</p>
+<p>Using the commands you mastered in the <a href="../1-bridging/">Build an EVPN-Based MAC-VRF Instance</a> lab exercise:</p>
 <ul>
 <li>Enable EVPN address family on the IBGP sessions</li>
 <li>Configure VLAN-to-VXLAN mapping on all switches using these VNIs:</li>
@@ -669,7 +669,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="bgp">IBGP sessions</h3>
+<h3 id="bgp">IBGP Sessions</h3>
 <table>
 <thead>
 <tr>

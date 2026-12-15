@@ -4,11 +4,11 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
+        <meta name="description" content="A Private VLAN (PVLAN) is (according to Wikipedia) a VLAN in which devices connected to a private port can communicate with devices connected to uplink ports...">
         <meta name="author" content="Ivan Pepelnjak, ipSpace.net AG">
         <link rel="canonical" href="https://evpn.bgplabs.net/services/1-pvlan/">
         <link rel="shortcut icon" href="../../img/favicon.ico">
-  <title>Building a Private VLAN with EVPN/VXLAN &#171; VXLAN and EVPN Labs</title>
+  <title>Private VLANs &#171; VXLAN and EVPN Labs</title>
         <link href="../../css/bootstrap.min.css" rel="stylesheet">
         <link href="../../css/fontawesome.min.css" rel="stylesheet">
         <link href="../../css/brands.min.css" rel="stylesheet">
@@ -69,7 +69,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing between VXLAN Segments</a>
+    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing Between VXLAN Segments</a>
 </li>
                                     
 <li>
@@ -81,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-only Underlay Network</a>
+    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-Only Underlay Network</a>
 </li>
                                 </ul>
                             </li>
@@ -90,7 +90,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../../evpn/1-bridging/" class="dropdown-item">Build an EVPN-based MAC-VRF instance</a>
+    <a href="../../evpn/1-bridging/" class="dropdown-item">Build an EVPN-Based MAC-VRF Instance</a>
 </li>
                                     
 <li>
@@ -98,11 +98,11 @@
 </li>
                                     
 <li>
-    <a href="../../evpn/3-irb/" class="dropdown-item">Integrated Routing and Bridging (IRB) with EVPN</a>
+    <a href="../../evpn/3-irb/" class="dropdown-item">IRB with EVPN MAC-VRF Instances</a>
 </li>
                                     
 <li>
-    <a href="../../evpn/4-asym-irb/" class="dropdown-item">EVPN Asymmetric Integrated Routing and Bridging</a>
+    <a href="../../evpn/4-asym-irb/" class="dropdown-item">EVPN Asymmetric IRB</a>
 </li>
                                     
 <li>
@@ -114,7 +114,7 @@
 </li>
                                     
 <li>
-    <a href="../../evpn/7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN instances</a>
+    <a href="../../evpn/7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN Instances</a>
 </li>
                                     
 <li>
@@ -131,7 +131,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="./" class="dropdown-item active" aria-current="page">Building a Private VLAN with EVPN/VXLAN</a>
+    <a href="./" class="dropdown-item active" aria-current="page">Private VLANs</a>
 </li>
                                 </ul>
                             </li>
@@ -276,7 +276,7 @@
 <p>A Private VLAN (PVLAN) is (according to <a href="https://en.wikipedia.org/wiki/Private_VLAN">Wikipedia</a>) a VLAN in which devices connected to a <em>private</em> port can communicate with devices connected to <em>uplink</em> ports but not with those connected to other <em>private</em> ports.</p>
 <p>For example, in the lab topology we&rsquo;ll be using, H1 and H2 can communicate with SRV but not with each other.</p>
 <p><img alt="Lab topology" src="../topology-pvlan.png" /></p>
-<p>In this lab exercise, you&rsquo;ll implement the private VLAN using the concepts you mastered in the <a href="../../evpn/1-bridging/">Build an EVPN-based MAC-VRF instance</a> exercise, but using slightly different route targets.</p>
+<p>In this lab exercise, you&rsquo;ll implement the private VLAN using the concepts you mastered in the <a href="../../evpn/1-bridging/">Build an EVPN-Based MAC-VRF Instance</a> exercise, but using slightly different route targets.</p>
 <h3 id="req">Device Requirements</h3>
 <p>You can use any device supported by the <em>netlab</em> <a href="https://netlab.tools/module/ospf/#platform-support">OSPF</a>, <a href="https://netlab.tools/module/bgp/#platform-support">BGP</a>, and <a href="https://netlab.tools/module/vlan/#platform-support">VLAN</a> configuration modules. The device should support VXLAN and EVPN.</p>
 <p>The Linux hosts attached to the lab switches are implemented with containers; your <em>netlab</em> installation will thus have to include Docker and <em>containerlab</em><sup id="fnref:UBI"><a class="footnote-ref" href="#fn:UBI">1</a></sup>.</p>
@@ -347,7 +347,7 @@
 <li>H1 should not be able to ping H2 (or vice versa)</li>
 </ul>
 <h2 id="troubleshooting">Troubleshooting</h2>
-<p>Start with the <a href="../../evpn/1-bridging/#tshoot">troubleshooting hints</a> from the <a href="../../evpn/1-bridging/">Build an EVPN-based MAC-VRF instance</a> lab exercise, then focus on the PVLAN-specific EVPN routes:</p>
+<p>Start with the <a href="../../evpn/1-bridging/#tshoot">troubleshooting hints</a> from the <a href="../../evpn/1-bridging/">Build an EVPN-Based MAC-VRF Instance</a> lab exercise, then focus on the PVLAN-specific EVPN routes:</p>
 <ul>
 <li>Inspect the EVPN IMET (type-3) routes. Each switch should have three IMET routes (one per switch). Two of those routes (S1/S2) should have route target 65000:200, the third one (S3) should have route target 65000:201. All three routes should have the same VXLAN VNI.</li>
 </ul>

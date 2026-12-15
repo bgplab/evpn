@@ -4,11 +4,11 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
+        <meta name="description" content="In the previous lab exercise, we created an EVPN-based VRF that connected two stretched VLANs.">
         <meta name="author" content="Ivan Pepelnjak, ipSpace.net AG">
         <link rel="canonical" href="https://evpn.bgplabs.net/evpn/4-asym-irb/">
         <link rel="shortcut icon" href="../../img/favicon.ico">
-  <title>EVPN Asymmetric Integrated Routing and Bridging &#171; VXLAN and EVPN Labs</title>
+  <title>EVPN Asymmetric IRB &#171; VXLAN and EVPN Labs</title>
         <link href="../../css/bootstrap.min.css" rel="stylesheet">
         <link href="../../css/fontawesome.min.css" rel="stylesheet">
         <link href="../../css/brands.min.css" rel="stylesheet">
@@ -69,7 +69,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing between VXLAN Segments</a>
+    <a href="../../vxlan/3-irb/" class="dropdown-item">Routing Between VXLAN Segments</a>
 </li>
                                     
 <li>
@@ -81,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-only Underlay Network</a>
+    <a href="../../vxlan/6-ipv6/" class="dropdown-item">Running VXLAN over an IPv6-Only Underlay Network</a>
 </li>
                                 </ul>
                             </li>
@@ -90,7 +90,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../1-bridging/" class="dropdown-item">Build an EVPN-based MAC-VRF instance</a>
+    <a href="../1-bridging/" class="dropdown-item">Build an EVPN-Based MAC-VRF Instance</a>
 </li>
                                     
 <li>
@@ -98,11 +98,11 @@
 </li>
                                     
 <li>
-    <a href="../3-irb/" class="dropdown-item">Integrated Routing and Bridging (IRB) with EVPN</a>
+    <a href="../3-irb/" class="dropdown-item">IRB with EVPN MAC-VRF Instances</a>
 </li>
                                     
 <li>
-    <a href="./" class="dropdown-item active" aria-current="page">EVPN Asymmetric Integrated Routing and Bridging</a>
+    <a href="./" class="dropdown-item active" aria-current="page">EVPN Asymmetric IRB</a>
 </li>
                                     
 <li>
@@ -114,7 +114,7 @@
 </li>
                                     
 <li>
-    <a href="../7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN instances</a>
+    <a href="../7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN Instances</a>
 </li>
                                     
 <li>
@@ -131,7 +131,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../../services/1-pvlan/" class="dropdown-item">Building a Private VLAN with EVPN/VXLAN</a>
+    <a href="../../services/1-pvlan/" class="dropdown-item">Private VLANs</a>
 </li>
                                 </ul>
                             </li>
@@ -417,7 +417,7 @@
 <li>If you&rsquo;re using VRRP, make sure that the switch closer to the host becomes the VRRP master</li>
 </ul>
 <h2 id="configure-vxlan-and-evpn">Configure VXLAN and EVPN</h2>
-<p>Using the procedure you mastered in the <a href="../1-bridging/">Build an EVPN-based MAC-VRF instance</a> and <a href="../3-irb/">Integrated Routing and Bridging (IRB) with EVPN</a> lab exercises, configure:</p>
+<p>Using the procedure you mastered in the <a href="../1-bridging/">Build an EVPN-Based MAC-VRF Instance</a> and <a href="../3-irb/">Integrated Routing and Bridging (IRB) with EVPN MAC-VRF Instances</a> lab exercises, configure:</p>
 <ul>
 <li>EVPN address family on the S1-S2 IBGP session</li>
 <li>MAC-VRF for the <em>red</em> and <em>blue</em> VLANs <em>on S1 and S2</em> using these parameters:</li>
@@ -461,7 +461,7 @@ PING hb (172.16.11.4): 56 data bytes
 3 packets transmitted, 3 packets received, 0% packet loss
 round-trip min/avg/max = 1.944/2.219/2.407 ms
 </code></pre>
-<p>Use the troubleshooting hints from the <a href="../1-bridging/#tshoot">Build an EVPN-based MAC-VRF instance</a> and <a href="../3-irb/#tshoot">Integrated Routing and Bridging (IRB) with EVPN</a> lab exercises if needed (we expect you&rsquo;re familiar with the traditional routing between VLAN segments).</p>
+<p>Use the troubleshooting hints from the <a href="../1-bridging/#tshoot">Build an EVPN-Based MAC-VRF Instance</a> and <a href="../3-irb/#tshoot">Integrated Routing and Bridging (IRB) with EVPN MAC-VRF Instances</a> lab exercises if needed (we expect you&rsquo;re familiar with the traditional routing between VLAN segments).</p>
 <h2 id="cheating">Cheating</h2>
 <ul>
 <li>Shut down your lab with the <strong>netlab down</strong> command</li>

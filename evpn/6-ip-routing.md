@@ -166,7 +166,7 @@ The route table entry contains all the information we need to forward packets ac
 * Remote VTEP (10.0.0.2)
 * Remote MAC address
 
-Most of these details (route targets, encapsulation type, VNI) are carried *in every EVPN route*, as we explored in the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise. 
+Most of these details (route targets, encapsulation type, VNI) are carried *in every EVPN route*, as we explored in the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise.
 
 Apart from a different prefix (IPv4 or IPv6 subnet versus MAC-IP information), the EVPN type-5 routes add a new extended community (Router's MAC) that is used to populate the destination MAC address of the Ethernet frames sent over the IP-VRF transit VXLAN segment. You can see the details of an EVPN type-5 route in the next printout:
 

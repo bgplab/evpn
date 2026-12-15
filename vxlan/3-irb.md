@@ -1,4 +1,4 @@
-# Routing between VXLAN Segments
+# Routing Between VXLAN Segments
 
 In the previous lab exercises, we extended isolated VLANs with VXLAN segments. Now, we'll add routing to the mix: the switches using VXLAN to extend VLANs will also route between them.
 

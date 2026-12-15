@@ -74,7 +74,7 @@ You'll configure the VLANs, *tenant* VRF, IP addresses on switch VLAN interfaces
 
 ## Configure VXLAN and EVPN
 
-Using the procedure you mastered in the [Build an EVPN-based MAC-VRF instance](1-bridging.md) and [Integrated Routing and Bridging (IRB) with EVPN](3-irb.md) lab exercises, configure:
+Using the procedure you mastered in the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) and [Integrated Routing and Bridging (IRB) with EVPN MAC-VRF Instances](3-irb.md) lab exercises, configure:
 
 * EVPN address family on the S1-S2 IBGP session
 * MAC-VRF for the *red* and *blue* VLANs *on S1 and S2* using these parameters:
@@ -107,7 +107,7 @@ PING hb (172.16.11.4): 56 data bytes
 round-trip min/avg/max = 1.944/2.219/2.407 ms
 ```
 
-Use the troubleshooting hints from the [Build an EVPN-based MAC-VRF instance](1-bridging.md#tshoot) and [Integrated Routing and Bridging (IRB) with EVPN](3-irb.md#tshoot) lab exercises if needed (we expect you're familiar with the traditional routing between VLAN segments).
+Use the troubleshooting hints from the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md#tshoot) and [Integrated Routing and Bridging (IRB) with EVPN MAC-VRF Instances](3-irb.md#tshoot) lab exercises if needed (we expect you're familiar with the traditional routing between VLAN segments).
 
 ## Cheating
 

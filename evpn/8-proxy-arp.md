@@ -1,3 +1,6 @@
+---
+description: "Use the MAC and IP addresses in EVPN MAC/IP routes to implement proxy ARP (ARP suppression) and reduce ARP flooding in EVPN MAC-VRF instances."
+---
 # Proxy ARP in EVPN MAC-VRF Instances
 
 IP-to-MAC address resolution using ARP/ND is the biggest source of flooding traffic in most IP networks, creating significant challenges in large layer-2 domains and forcing some Internet eXchange Point (IXP) operators to deploy countermeasures such as [ARP sponge](https://github.com/AMS-IX/arpsponge).
@@ -34,7 +37,7 @@ Assuming you already [set up your lab infrastructure](../1-setup.md):
 * A MAC-VRF is configured for the *red* VLAN using import- and export route target `65000:100`
 
 !!! warning
-    Your lab won't have the EVPN address family in IBGP sessions, VXLAN configuration, or MAC-VRF configuration if _netlab_ can't configure them on your device. In that case, use the procedure you've mastered in the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise to configure them.
+    Your lab won't have the EVPN address family in IBGP sessions, VXLAN configuration, or MAC-VRF configuration if _netlab_ can't configure them on your device. In that case, use the procedure you've mastered in the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise to configure them.
 
 ## Establishing the Baseline
 

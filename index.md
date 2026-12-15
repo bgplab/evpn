@@ -1,5 +1,6 @@
 ---
 title: Labs Overview
+description: "Hands-on VXLAN and EVPN lab exercises built with netlab: VXLAN, EVPN bridging and routing, complex EVPN services, and EVPN designs on many platforms."
 ---
 # Open-Source VXLAN/EVPN Configuration Labs
 
@@ -24,27 +25,27 @@ Over a dozen labs are already waiting for you (with [more coming soon](3-upcomin
 
 In these labs, you'll learn how to configure VXLAN with static ingress replication and use it to build VLANs, layer-3 segments, or VRF-Lite deployments:
 
-* [Extend a single VLAN segment with VXLAN](vxlan/1-single.md)
-* [More complex VXLAN deployment scenario](vxlan/2-complex.md)
-* [Routing between VXLAN segments](vxlan/3-irb.md)
-* [Anycast gateways on VXLAN segments](vxlan/4-anycast.md)
+* [Extend a Single VLAN Segment with VXLAN](vxlan/1-single.md)
+* [More Complex VXLAN Deployment Scenario](vxlan/2-complex.md)
+* [Routing Between VXLAN Segments](vxlan/3-irb.md)
+* [Anycast Gateways on VXLAN Segments](vxlan/4-anycast.md)
 * [Implement VRF-Lite with VXLAN](vxlan/5-vrf-lite.md)
-* [Running VXLAN over an IPv6-only underlay network](vxlan/6-ipv6.md)<!-- new -->
+* [Running VXLAN over an IPv6-Only Underlay Network](vxlan/6-ipv6.md)<!-- new -->
 
 ## Configure EVPN {#evpn}
 
 After mastering the basics of using VXLAN to stretch Ethernet segments across an IP network, you'll add EVPN control plane to a VXLAN setup:
 
-* [Build an EVPN-based MAC-VRF instance](evpn/1-bridging.md)
-* [More complex EVPN/VXLAN bridging scenario](evpn/2-complex.md)
-* [Integrated Routing and Bridging (IRB) with EVPN MAC-VRF instances](evpn/3-irb.md)
-* [EVPN asymmetric Integrated Routing and Bridging (IRB)](evpn/4-asym-irb.md)<!--new-->
+* [Build an EVPN-Based MAC-VRF Instance](evpn/1-bridging.md)
+* [More Complex EVPN/VXLAN Bridging Scenario](evpn/2-complex.md)
+* [Integrated Routing and Bridging (IRB) with EVPN MAC-VRF Instances](evpn/3-irb.md)
+* [EVPN Asymmetric Integrated Routing and Bridging (IRB)](evpn/4-asym-irb.md)<!--new-->
 * [Implement VRF-Lite with EVPN/VXLAN](evpn/5-vrf-lite.md)<!--new-->
-* [VPN IP routing in EVPN Fabrics](evpn/6-ip-routing.md)<!--new-->
-* [Symmetric IRB with IP-VRF EVPN instances](evpn/7-symm-irb.md)<!--new-->
-* [Proxy ARP in EVPN MAC-VRF instances](evpn/8-proxy-arp.md)<!--new-->
+* [VPN IP Routing in EVPN Fabrics](evpn/6-ip-routing.md)<!--new-->
+* [Symmetric IRB with IP-VRF EVPN Instances](evpn/7-symm-irb.md)<!--new-->
+* [Proxy ARP in EVPN MAC-VRF Instances](evpn/8-proxy-arp.md)<!--new-->
 * [Intra-Subnet Routing with ARP Routes](evpn/9-arp-routes.md)<!--new-->
-* Using EVPN in an IPv6-only underlay network
+* Using EVPN in an IPv6-Only Underlay Network
 
 ## Complex EVPN Services {#services}
 
@@ -58,5 +59,5 @@ Got fluent with the EVPN control plane? Try out more complex EVPN-based services
 EVPN was designed for use with IBGP sessions, with BGP next hops resolved via an IGP (usually OSPF or IS-IS). Today, you can see a plethora of alternative designs, including:
 
 * [BGP Route Reflectors in EVPN Fabrics](design/1-rr.md)<!-- new -->
-* [EBGP-only EVPN](design/2-ebgp.md)<!-- new -->
-* Multi-pod EVPN
+* [EBGP-Only EVPN](design/2-ebgp.md)<!-- new -->
+* Multi-Pod EVPN

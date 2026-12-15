@@ -4,11 +4,11 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        
+        <meta name="description" content="While RFC 7348 specifies VXLAN transport over IPv4 and IPv6, very few vendors implemented VXLAN over IPv6.">
         <meta name="author" content="Ivan Pepelnjak, ipSpace.net AG">
         <link rel="canonical" href="https://evpn.bgplabs.net/vxlan/6-ipv6/">
         <link rel="shortcut icon" href="../../img/favicon.ico">
-  <title>Running VXLAN over an IPv6-only Underlay Network &#171; VXLAN and EVPN Labs</title>
+  <title>Running VXLAN over an IPv6-Only Underlay Network &#171; VXLAN and EVPN Labs</title>
         <link href="../../css/bootstrap.min.css" rel="stylesheet">
         <link href="../../css/fontawesome.min.css" rel="stylesheet">
         <link href="../../css/brands.min.css" rel="stylesheet">
@@ -69,7 +69,7 @@
 </li>
                                     
 <li>
-    <a href="../3-irb/" class="dropdown-item">Routing between VXLAN Segments</a>
+    <a href="../3-irb/" class="dropdown-item">Routing Between VXLAN Segments</a>
 </li>
                                     
 <li>
@@ -81,7 +81,7 @@
 </li>
                                     
 <li>
-    <a href="./" class="dropdown-item active" aria-current="page">Running VXLAN over an IPv6-only Underlay Network</a>
+    <a href="./" class="dropdown-item active" aria-current="page">Running VXLAN over an IPv6-Only Underlay Network</a>
 </li>
                                 </ul>
                             </li>
@@ -90,7 +90,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../../evpn/1-bridging/" class="dropdown-item">Build an EVPN-based MAC-VRF instance</a>
+    <a href="../../evpn/1-bridging/" class="dropdown-item">Build an EVPN-Based MAC-VRF Instance</a>
 </li>
                                     
 <li>
@@ -98,11 +98,11 @@
 </li>
                                     
 <li>
-    <a href="../../evpn/3-irb/" class="dropdown-item">Integrated Routing and Bridging (IRB) with EVPN</a>
+    <a href="../../evpn/3-irb/" class="dropdown-item">IRB with EVPN MAC-VRF Instances</a>
 </li>
                                     
 <li>
-    <a href="../../evpn/4-asym-irb/" class="dropdown-item">EVPN Asymmetric Integrated Routing and Bridging</a>
+    <a href="../../evpn/4-asym-irb/" class="dropdown-item">EVPN Asymmetric IRB</a>
 </li>
                                     
 <li>
@@ -114,7 +114,7 @@
 </li>
                                     
 <li>
-    <a href="../../evpn/7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN instances</a>
+    <a href="../../evpn/7-symm-irb/" class="dropdown-item">Symmetric IRB with IP-VRF EVPN Instances</a>
 </li>
                                     
 <li>
@@ -131,7 +131,7 @@
                                 <ul class="dropdown-menu">
                                     
 <li>
-    <a href="../../services/1-pvlan/" class="dropdown-item">Building a Private VLAN with EVPN/VXLAN</a>
+    <a href="../../services/1-pvlan/" class="dropdown-item">Private VLANs</a>
 </li>
                                 </ul>
                             </li>
@@ -199,7 +199,7 @@
     <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary" style="margin-bottom: 1em;">
       <ul class="nav flex-column">
           
-      <li class="nav-item" data-level="1"><a href="#running-vxlan-over-an-ipv6-only-underlay-network" class="nav-link">Running VXLAN over an IPv6-only Underlay Network</a>
+      <li class="nav-item" data-level="1"><a href="#running-vxlan-over-an-ipv6-only-underlay-network" class="nav-link">Running VXLAN over an IPv6-Only Underlay Network</a>
         <ul class="nav flex-column">
       <li class="nav-item" data-level="3"><a href="#req" class="nav-link">Device Requirements</a>
         <ul class="nav flex-column">
@@ -264,7 +264,7 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="running-vxlan-over-an-ipv6-only-underlay-network">Running VXLAN over an IPv6-only Underlay Network</h1>
+<h1 id="running-vxlan-over-an-ipv6-only-underlay-network">Running VXLAN over an IPv6-Only Underlay Network</h1>
 <p>While <a href="https://datatracker.ietf.org/doc/html/rfc7348">RFC 7348</a> specifies VXLAN transport over IPv4 and IPv6, very few vendors implemented VXLAN over IPv6. That unfortunate situation is slowly changing with the advent of IPv6-only data centers (and related customer pressure), leading to several implementations of VXLAN over IPv6. Does your device support it? You&rsquo;ll find out in this lab exercise.</p>
 <p><img alt="Lab topology" src="../topology-ipv6.png" /></p>
 <h3 id="req">Device Requirements</h3>

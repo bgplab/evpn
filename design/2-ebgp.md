@@ -1,4 +1,4 @@
-# EVPN Designs: EBGP-Only EVPN
+# EBGP-Only EVPN
 
 EVPN was designed for use on IBGP sessions within an autonomous system, with IGP (OSPF or IS-IS) providing paths to BGP next hops. However, after the *[BGP as a better IGP](https://nanog.org/news-stories/nanog-tv/top-talks/building-scalable-data-centers-bgp-better-igp/)* idea (formalized in [RFC 7938](https://datatracker.ietf.org/doc/html/rfc7938)) became popular, multiple vendors started implementing EVPN in various combinations of IBGP and EBGP.
 
