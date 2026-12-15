@@ -1,3 +1,6 @@
+---
+description: "Use the MAC and IP addresses in EVPN MAC/IP routes to implement proxy ARP (ARP suppression) and reduce ARP flooding in EVPN MAC-VRF instances."
+---
 # Proxy ARP in EVPN MAC-VRF Instances
 
 IP-to-MAC address resolution using ARP/ND is the biggest source of flooding traffic in most IP networks, creating significant challenges in large layer-2 domains and forcing some Internet eXchange Point (IXP) operators to deploy countermeasures such as [ARP sponge](https://github.com/AMS-IX/arpsponge).

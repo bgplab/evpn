@@ -1,3 +1,6 @@
+---
+description: "Run the VXLAN/EVPN labs in a free GitHub codespace with container-based lab devices (Arista cEOS or Nokia SR Linux)."
+---
 # Use GitHub Codespaces
 
 You can run VXLAN/EVPN labs in (free[^UTAP]) [GitHub codespaces](https://docs.github.com/en/codespaces/overview); all you need is a GitHub account:

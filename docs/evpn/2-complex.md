@@ -1,3 +1,6 @@
+---
+description: "Use EVPN to extend several VLANs, where some VLANs aren't present on all switches and one bridge domain uses different VLAN tags on different switches."
+---
 # More Complex EVPN/VXLAN Bridging Scenario
 
 After finishing the [Build an EVPN-based MAC-VRF instance](1-bridging.md) lab exercise, let's do a slightly more complex scenario:

@@ -1,3 +1,6 @@
+---
+description: "Extend several VLANs with VXLAN, where some VLANs aren't present on all switches and one bridge domain uses different VLAN tags on different switches."
+---
 # More Complex VXLAN Deployment Scenario
 
 After finishing the [Extend a Single VLAN Segment with VXLAN](1-single.md) lab exercise, let's do a slightly more complex scenario:
