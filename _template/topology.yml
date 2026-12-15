@@ -5,11 +5,11 @@ defaults.sources.extra: [ ../../defaults.yml ]
 version: '25.10'
 # Uncomment when the lab has validation tests (and set 'version' to the
 # netlab release the tests need)
-#_include: [ validate.yml ]
+# _include: [ validate.yml ]
 
 # check_evpn: remove VXLAN/EVPN from devices on which netlab can't configure EVPN
 # no_bgp_vrf: remove BGP from VRFs, so the student has to configure it
-#plugin: [ check_evpn, no_bgp_vrf ]
+# plugin: [ check_evpn, no_bgp_vrf ]
 
 groups:
   _auto_create: True
@@ -19,18 +19,18 @@ groups:
     members: [ h1, h2 ]
     device: linux
 # Preconfigured devices the student doesn't configure
-#  external:
-#    members: [ x1 ]
-#    module: [ vlan, ospf, bgp, vxlan, evpn ]
+#   external:
+#     members: [ x1 ]
+#     module: [ vlan, ospf, bgp, vxlan, evpn ]
 
 # Preconfigured modules. Add the modules the student has to configure
 # (usually vxlan and evpn, sometimes vrf or gateway) only to solution.yml
 module: [ vlan, ospf, bgp ]
 bgp.as: 65000
 
-#vrfs:
-#  tenant:
-#    ospf: False
+# vrfs:
+#   tenant:
+#     ospf: False
 
 vlans:
   tenant:
@@ -40,9 +40,9 @@ vlans:
 
 # Custom configuration templates (<name>/<device>.j2) are deployed with
 # 'config: [ <name> ]' on a node or group
-#nodes:
-#  s1:
-#    config: [ TEMPLATE ]
+# nodes:
+#   s1:
+#     config: [ TEMPLATE ]
 
 links: [ s1-s2 ]
 

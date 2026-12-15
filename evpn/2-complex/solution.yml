@@ -4,7 +4,7 @@ defaults.sources.extra: [ ../../defaults.yml ]
 defaults.evpn.attributes.node_vlan.evi: rd
 
 version: '25.10'
-#_include: [ validate.yml ]
+# _include: [ validate.yml ]
 
 groups:
   _auto_create: True

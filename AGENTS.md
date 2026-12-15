@@ -90,7 +90,7 @@ Labs are identified by `<category>/<id>-<slug>`, where `<id>` is a number (`vxla
    - `module:` — the modules netlab preconfigures (usually `vlan`, `ospf`, `bgp`). Leave out the modules the student has to configure (typically `vxlan`, `evpn`, sometimes `vrf` or `gateway`); add them in `solution.yml`.
    - `groups.switches` (the student's devices) and `groups.hosts` (`device: linux`, often with the `routing` module for static routes); `groups.external.members` for preconfigured devices the student doesn't configure.
    - `plugin:` — `check_evpn` when the topology configures EVPN and the student might use a device netlab can't configure, `no_bgp_vrf` when the student has to configure BGP in VRFs.
-   - `_include: [ validate.yml ]` when you have validation tests (leave the commented-out `#_include` line otherwise).
+   - `_include: [ validate.yml ]` when you have validation tests (leave the commented-out `# _include` line otherwise).
    - Use **netlab features** (`vlans`, `vrfs`, `vxlan.*`, `evpn.*`, `gateway.*` attributes) instead of custom configuration templates whenever possible.
    - Custom device config goes into `<name>/<device>.j2` inside the lab directory and is referenced with `config: [ <name> ]` on the node or group (or deployed by the student with `netlab config <name>`).
    - `message:` — tells the user the lab is ready and how to connect to the devices.
