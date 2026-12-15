@@ -129,7 +129,7 @@ Let's recap how we implemented the packet forwarding in the tenant network:
 * Routing within the *tenant* VRF uses an IP-VRF instance
 * Both switches act as first-hop gateways for the attached hosts
 
-![Lab topology](topology-symm-irb.png)
+![Lab topology](packet-flow-symm-irb.png)
 
 That setup results in the following forwarding paths:
 
