@@ -1,4 +1,4 @@
-# EVPN Asymmetric IRB
+# EVPN Asymmetric Integrated Routing and Bridging (IRB)
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 

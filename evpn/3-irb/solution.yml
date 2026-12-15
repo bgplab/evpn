@@ -1,4 +1,4 @@
-# Integrated Routing and Bridging (IRB) with EVPN
+# Integrated Routing and Bridging (IRB) with EVPN MAC-VRF Instances
 ---
 defaults.sources.extra: [ ../../defaults.yml ]
 
@@ -63,8 +63,8 @@ nodes:
 links: [ s1-s2 ]
 
 message: |
-  The solution for the "Integrated Routing and Bridging (IRB) with EVPN" lab is
-  ready. Do not cheat (you learn more if you figure things out on your own). Use
-  this topology only when everything else fails.
+  The solution for the "Integrated Routing and Bridging (IRB) with EVPN MAC-VRF
+  Instances" lab is ready. Do not cheat (you learn more if you figure things out
+  on your own). Use this topology only when everything else fails.
 
   Use "netlab connect" to connect to lab devices.

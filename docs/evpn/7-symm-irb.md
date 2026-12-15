@@ -39,7 +39,7 @@ Assuming you already [set up your lab infrastructure](../1-setup.md):
 
 Use the following steps to configure S1 and S2:
 
-* Configure the anycast first-hop gateway (`172.16.11.42`) in the *red* VLAN using what you've learned in the [Integrated Routing and Bridging (IRB) with EVPN](3-irb.md) exercise
+* Configure the anycast first-hop gateway (`172.16.11.42`) in the *red* VLAN using what you've learned in the [Integrated Routing and Bridging (IRB) with EVPN MAC-VRF Instances](3-irb.md) exercise
 * Using the process you've mastered in the [Build an EVPN-Based MAC-VRF Instance](1-bridging.md) lab exercise, enable EVPN and configure a MAC-VRF instance for the *red* VLAN.
 
 | Parameter     | Value     |
